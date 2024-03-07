@@ -1,4 +1,6 @@
-Welcome to my Docker wiki! !
+_**Welcome to my wiki of Docker!!**_
+
+
 
 # This is made so we can understand how to use docker.
 
@@ -11,10 +13,7 @@ Welcome to my Docker wiki! !
 * ## Getting started with Docker
 If you are using docker for the first time it is highly recommended to follow the tutorial
 1. Open Docker Desktop
-1. Type the following command in your terminal : docker run -dp 80:80 docker/getting-started
+1. Type the following command in your terminal : `docker run -dp 80:80 docker/getting-started`
 1. Open your browser to : http://localhost/
 1. follow the various steps
-
-
-
 
