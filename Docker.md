@@ -2,7 +2,7 @@ _**Welcome to my wiki of Docker!!**_
 
 
 
-# This is made so we can understand how to use docker.
+# This is made so we know how to use docker.
 
 * ##  Installation
 1. First we need to go https://www.docker.com/products/docker-desktop/
