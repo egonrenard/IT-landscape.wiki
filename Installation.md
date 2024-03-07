@@ -1,1 +1,0 @@
-1. go to https://www.docker.com/products/docker-desktop/ 
