@@ -12,7 +12,7 @@ _**Welcome to my wiki of Docker!!**_
 1. Start Docker desktop.
 
 **If you are using windows home 10 you might get an error:**
->   _**_docker desktop hardware assisted virtualization and data execution protection must be enabled in the bios_**_
+>   _**_docker desktop is unable to detect a hypervisor. Hardware assisted virtualization and data execution protection must be enabled in the bios._**_
 > >  There are 2 options to resolv this problem:
 > > 1. Go to **Control Panel > Program > Program and Features**.  Then click on **Turn Windows features on or off** . Then select **Hyper-v** and click **ok**
 > > 1. If you don't have this option you need to restart your computer and **open the bios**. Then go to **cpu **and activate the **option virtualization enable**
