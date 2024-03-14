@@ -3,4 +3,4 @@
 ## [Home](https://github.com/https://github.com/egonrenard/IT-landscape/wiki)
 
 ## [Docker](https://github.com/egonrenard/IT-landscape/wiki/Docker)
-* [Getting started](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started)
+* _[Getting started](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started)
