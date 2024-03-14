@@ -1,15 +1,8 @@
-Welkom bij mijn wiki pagina voor IT-Landscape.
+**# Welcome to my wiki page for IT-Landscale.**
 
-
-Hieronder vind je meer uitleg van volgende topics en hoe deze te gebruiken:
-
-* # [Docker](Docker)
+This is my home page were you will get the information about the diffrent topics that we will discus.
 
 
 
-* # [CMS](CMS)
-
-
-* # [My CV](My_CV)
 
 
