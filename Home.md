@@ -1,8 +1,16 @@
-**# Welcome to my wiki page for IT-Landscale.**
+# Welcome to my wiki page for IT-Landscale.
 
-This is my home page were you will get the information about the diffrent topics that we will discus.
+_**Welcome to my home page!**_
+
+_the various components that I will discuss on my repository are:_
+
+>##  Docker <br>
+> uitleg
 
 
+>##  CMS <br>
+> uitleg
 
 
-
+> ## CV <br>
+>  uitleg
