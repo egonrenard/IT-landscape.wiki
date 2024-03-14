@@ -11,5 +11,10 @@ Hieronder vind je meer uitleg van volgende topics en hoe deze te gebruiken:
 
 
 * # CMS
+1. [My_CMS](My_CMS)
+1. [Drupal_Instructions](Drupal_Instructions)
 
+*# My CV
+1. [CV_Egon](CV_Egon)
+1. [Steps_Taken](Steps_Takeb)
 
