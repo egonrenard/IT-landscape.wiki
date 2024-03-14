@@ -1,3 +1,5 @@
 Welcome to the IT-landscape wiki!
 
-1. [Docker link](Docker)
+Hieronder vind je meer uitleg van volgende topics:
+
+1. [Docker](Docker)
