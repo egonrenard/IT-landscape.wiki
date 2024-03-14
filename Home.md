@@ -10,7 +10,6 @@ Hieronder vind je meer uitleg van volgende topics en hoe deze te gebruiken:
 * # [CMS](CMS)
 
 
-* # [My CV](My CV)
-1. [CV_Egon](CV_Egon)
-1. [Steps_Taken](Steps_Takeb)
+* # [My_CV](My_CV)
+
 
