@@ -2,7 +2,7 @@
 
 _**Welcome to my home page!**_
 
-_the various components that I will discuss on my repository are:_
+_the various topics that I will discuss on my repository are:_
 
 >##  Docker <br>
 > uitleg
