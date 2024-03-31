@@ -39,7 +39,7 @@ Here are some useful commands.
 1. `docker-compose` - This command is used to manage multi-container Docker applications.
 1. `docker push <username/image name>` - This command is used to push an image to the docker hub repository.
 
-Next page **_[Dockerfile](https://github.com/egonrenard/IT-landscape/wiki/Dockerfile)_**<br>
+* Next page <**_[Dockerfile](https://github.com/egonrenard/IT-landscape/wiki/Dockerfile)_**>
 
 
 
