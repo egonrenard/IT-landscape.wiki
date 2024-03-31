@@ -24,7 +24,7 @@ We push our images to share with others, to work as a team . <br>By pushing imag
 By pushing docker images contributors are allowed to acces and use the images easily.
 
 
-* # Once you have the Dockerfile you can start building images.
+* # Create a Docker Container
 
-
+* # Use a Docker Container
 
