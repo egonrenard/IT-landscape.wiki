@@ -9,8 +9,11 @@ So an image is a executable package that contains everything needed to run a pie
 
 
 
-* # What is a Docker Container ?
-A container is a standard unit of software that packages up code and all its dependencies so the application runs quickly <br>and reliably from one computer environment to another. <br>A container is created from a Docker image and runs as an isolated process on a host, sharing the kernel with other container but with its own file system, network inferfaces and process space.
+* # Create a Docker Image
+You can create a Docker Image using a Dockerfile or you can create an image from a container.<br>
+_**Using a Dockerfile:**_ We create a dockerimage with the command `build . -t <image name> ` <br>
+_**Using a Container:** _ docker run -d --<name of container> <name of image>
+
 
 
 * # How to donwload a Docker Image?
