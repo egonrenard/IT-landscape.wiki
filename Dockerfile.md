@@ -17,6 +17,7 @@ To use a Dockerfile on your computer you can either create one yourself, downloa
 1. _**Download:**_ For cloning a Dockerfile or repository you need to have git installed! After you need to open your terminal and go to the folder where you want to clone the repository to and use `git clone <repository url>` . 
 
 * # Once you have the Dockerfile you can start building images.
+Go to the next page to find more information about  < **_[Docker images](https://github.com/egonrenard/IT-landscape/wiki/Docker_image)_**>
 
 
 
