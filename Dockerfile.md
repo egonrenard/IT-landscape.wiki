@@ -2,7 +2,7 @@ _**This page gives more information about a Dockerfile!!**_
 
 
 
-* # What is a Docker?
+* # What is Docker?
 
 Docker is a platform that allows developers to package applications and their dependencies into containers wich can then be run consistently across different environments. This makes it easier to create, deploy and run applications by using these containers.
 
