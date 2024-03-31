@@ -11,8 +11,8 @@ So an image is a executable package that contains everything needed to run a pie
 
 * # Create a Docker Image
 You can create a Docker Image using a Dockerfile or you can create an image from a container.<br>
-_**Using a Dockerfile:**_ We create a dockerimage with the command `build . -t <image name> ` <br>
-_**Using a Container:** _ docker run -d --<name of container> <name of image>
+1. _**Using a Dockerfile:**_  We create a dockerimage with the command `build . -t <image name> ` <br>
+1. _**Using a Container:**_ `docker run -d --<name of container> <name of image>`
 
 
 
