@@ -9,7 +9,7 @@ So an image is a executable package that contains everything needed to run a pie
 
 
 
-* # How to create a Docker Container ?
+* # What is a Docker Container ?
 
 
 
