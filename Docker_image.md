@@ -14,6 +14,8 @@ You can create a Docker Image using a Dockerfile or you can create an image from
 1. _**Using a Dockerfile:**_  We create a dockerimage with the command `build . -t <image name> ` <br>
 1. _**Using a Container:**_ `docker run -d --<name of container> <name of image>`
 
+after we can check with the command `docker images` if the image is created.
+
 
 
 * # How to donwload a Docker Image?
