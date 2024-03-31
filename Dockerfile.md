@@ -9,7 +9,7 @@ Docker is a platform that allows developers to package applications and their de
 * # What is a Dockerfile?
 
 A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image.
-The Dockerfile is essentially the instructions to build an image. The advantage of a Dockerfile is that the automatic builds will ensure you have the latest version avaible. This is good for the security as you don't want to install any vulnerable software.
+The Dockerfile is essentially the instructions to build an image.<br> The advantage of a Dockerfile is that the automatic builds will ensure you have the latest version avaible.<br> This is good for the security as you don't want to install any vulnerable software.
 
 * # How to use the Dockerfile?
 To use a Dockerfile on your computer you can either create one yourself, download one from your repository or copy one.
