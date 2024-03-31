@@ -1,12 +1,15 @@
-_**This page gives more information about a Docker Images!!**_
-
+_**This page gives more information about a Docker Images & Containers!!**_
 
 
 * # What is a Docker Image?
+A Docker image is a file that is used to execute code in a Docker container. A Docker Image act as a set of instructions to build a Docker Container.<br>
+Docker Images also serve as a starting point when using Docker. An Image contains application code, libraries, tools, dependecies and other files needed to run an application. Docker images have mulitple layers, each layer originating from the previous layer but differing from it.
+Once a container is created, a writable layer is added on top of the image , allowing a user to make changes.
+So an image is a executable package that contains everything needed to run a piece of software. It serves as the basis for Docker Containers.
 
 
 
-* # How to create a Docker Image?
+* # How to create a Docker Container ?
 
 
 
