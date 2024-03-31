@@ -18,9 +18,15 @@ after we can check with the command `docker images` if the image is created.
 
 
 
-* # How to donwload a Docker Image?
+* # Push a Docker Image 
+If you want to push your image to docker hub you can use `docker push yourusername/imagename`
+Yo
+
+
 
 * # Once you have the Dockerfile you can start building images.
 Go to the next page to find more information about  < **_[Docker images](https://github.com/egonrenard/IT-landscape/wiki/Docker_image)_**>
+We push our images to share with others, to work as a team . By pushing images to Docker you can automate the deployment of your application to various environments. It is also used in case of data loss or system failure. 
+By pushing docker images contributors are allowed to acces and use the images easily.
 
 
