@@ -15,7 +15,28 @@ The Dockerfile is essentially the instructions to build an image.<br> The advant
 * # How to use the Dockerfile?
 To use a Dockerfile on your computer you can either create one yourself, download one from your repository or copy one.
 1. _**Create one:**_ The easiest way is to create a file, without extension, with the name Dockerfile. In this file you put in the commands that you want to use.
-1. _**Download:**_ For cloning a Dockerfile or repository you need to have git installed! After you need to open your terminal and go to the folder where you want to clone the repository to and use `git clone <repository url>` . 
+1. _**Download:**_ For cloning a Dockerfile or repository you need to have git installed! After you need to open your terminal and go to the folder where you want to clone the repository to and use `git clone <repository url>`. 
+
+* # How to use the Dockerfile?
+> using a text editor or code editor to open a dockerfile you will see something like this:
+> > FROM node:18-alpine <br>
+> > WORKDIR /app<br>
+> > COPY . .<br>
+> > RUN yarn install --production<br>
+> > CMD ["node", "src/index.js"]<br><br>
+> > EXPOSE 3000<br>
+> > FROM node:carbon<br>
+> > WORKDIR /app<br>
+> > COPY . /app<br>
+> > RUN npm install<br>
+> > CMD ["npm","start"]<br><br>
+> > FROM node:14-alpine3.16<br>
+> > WORKDIR /app<br>
+> > COPY ..<br>
+> > RUN npm install<br>
+> > CMD ["npm","start"]<br>
+
+
 
 * # Once you have the Dockerfile you can start building images.
 Go to the next page to find more information about  < **_[Docker images](https://github.com/egonrenard/IT-landscape/wiki/Docker_image)_**>
