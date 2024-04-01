@@ -17,7 +17,7 @@ To use a Dockerfile on your computer you can either create one yourself, downloa
 1. _**Create one:**_ The easiest way is to create a file, without extension, with the name Dockerfile. In this file you put in the commands that you want to use.
 1. _**Download:**_ For cloning a Dockerfile or repository you need to have git installed! After you need to open your terminal and go to the folder where you want to clone the repository to and use `git clone <repository url>`. 
 
-* # How to use the Dockerfile?
+* # Some examples of a Dockerfile
 > using a text editor or code editor to open a dockerfile you will see something like this:
 > > FROM node:18-alpine <br>
 > > WORKDIR /app<br>
