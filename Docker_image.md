@@ -29,4 +29,6 @@ Once a image is build you can urn a container based on the image useing the comm
 docker run is the command used to run the container,<br> **-d** is **detached mode**  and **-p 8080:3000** is for **portmapping**.<br> Docker tells to port 8080 to host the container on port 3000. <br>
 So if we browse to http://localhost:8080 , we send a request to the docker container that is hosted on port 3000. 
 
+* # More information about Docker Compose
+you can find more information about <_[Docker Compose](https://github.com/egonrenard/IT-landscape/wiki/Docker-Compose)_> here
 
