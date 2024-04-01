@@ -24,7 +24,8 @@ We push our images to share with others, to work as a team . <br>By pushing imag
 By pushing docker images contributors are allowed to acces and use the images easily.
 
 
-* # Create a Docker Container
+* # Run a Docker Container
+Once a image is build you can urn a container based on the image useing the command `docker run -d -p 8080:3000 <image name>` <br>
+docker run is the command used to run the container, -d is detached mode and -p 8080:3000 is for portmapping. Docker tells to port 8080 to host the container on port 3000. So if we browse to http://localhost:8080 , we send a request to the docker container that is hosted on port 3000. 
 
-* # Use a Docker Container
 
