@@ -29,17 +29,32 @@ This is a very basic example of a YAML file:
 >       &emsp;&emsp; `nuts: peanuts` <br>
 >       &emsp;&emsp; `sweets: raisins` <br>
 
-* ## How to use Docker Compose
+* ## Install Docker Compose
+_If you have already installed Docker Desktop for windows or Docker toolbox then you don't need to do a separate installation for docker compose._<br>
+<br>
 First you need to install the Docker Compose plugin
-1. If you don't have Docker Desktop, install Docker Desktop first <https://github.com/egonrenard/IT-landscape/wiki/Getting-Started>
+1. If you don't have Docker Desktop, **install Docker Desktop** first <[install Docker](https://github.com/egonrenard/IT-landscape/wiki/Docker)>
+1. Install the compose plugin:
+u can do this these commands `sudo apt-get update` &` sudo apt-get install docker-compose-plugin` <br>
+After you can check with `docker compose version` if compose is installed correctly
+
+* ## Set up Docker Compose.
+1. First you need to **define** the diffrent services that your application needs in the docker-compose.yml file.
+1. **Check** if there are **no other copies** of the containers running. use `docker ps` to list the containers and use `docker rm -f <container id>` to remove them.
+1.  **Start up** the application with `docker compuse up` . U can use `-d` to run the application in the background.
+1. Look at the **logs** using `docker compose logs -f`. 
+1. Now you should be able to open your app in the browser on the **localhost:portnumber**
 
 
 
+* ## Some usefull commands:
+`docker-compose up` : all the services in the docker-compose.yml are started
+`docker-compose down` : stops & removes containers, networks and volumes that are created with docker-compose up
+`docker-compose ps` : shows the status of all services
+`docker-compose logs` : shows the logs of all the services
+`docker-compose restart` : restarts the services
+`docker-compose exec <service> <command>` : excecute a service on a container
+`docker-compose build` : builds a docker image of the services
 
-
-* ## Run a Docker Container
-
-
-* ## More information about Docker Compose
 
 
