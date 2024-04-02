@@ -1,16 +1,16 @@
-_**This page gives more information about a Dockerfile!!**_
+_**This page provides more information about a Dockerfile!!**_
 
 
 
 * # What is Docker?
 
-Docker is a platform that allows developers to package applications and their dependencies into containers wich can then be run consistently across different environments. This makes it easier to create, deploy and run applications by using these containers.<br>
-These containers can be excecuted on every system that has docker installed, regardless of the underlying infrastructure. 
+Docker is a platform that allows developers to package applications and their dependencies into containers, wich can then be run consistently across different environments. This makes it easier to create, deploy and run applications by using these containers.<br>
+These containers can be excecuted on any system that has docker installed, regardless of the underlying infrastructure. 
 
 * # What is a Dockerfile?
 
 A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image.
-The Dockerfile is essentially the instructions to build an image.<br> The advantage of a Dockerfile is that the automatic builds will ensure you have the latest version avaible.<br> This is good for the security as you don't want to install any vulnerable software.
+The Dockerfile is essentially the instructions to build an image.<br> One of the advantages of using a Dockerfile is that the automatic builds ensure you have the latest version avaible.<br> This is good for the security as you don't want to install any vulnerable software.
 
 * # How to use the Dockerfile?
 To use a Dockerfile on your computer you can either create one yourself, download one from your repository or copy one.
