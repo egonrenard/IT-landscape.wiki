@@ -1,8 +1,8 @@
-_**This page provides more information about a Docker Images & Containers!!**_
+_**Welcome to my Docker Wiki**_
 
+# **Welcome to my Docker WikiThis page provides more information about a Docker Images & Containers!!**
 
-
-* # What is a Docker Image?
+* ## What is a Docker Image?
 A Docker image is a file that is used to execute code in a Docker container. It serves as a set of instructions to build a Docker Container.<br>
 Docker Images act as a starting point and contain application code, libraries, tools, dependecies and other files needed to run an application. <br><br>Docker images have mulitple layers, each layer originating from the previous layer but differing from it.<br>
 Once a container is created, a writable layer is added on top of the image , allowing a user to make changes.<br><br>
@@ -10,7 +10,7 @@ So an image is a executable package that contains everything needed to run a pie
 
 
 
-* # Create a Docker Image
+* ## Create a Docker Image
 You can create a Docker Image using a Dockerfile or you can create an image from a container.<br>
 1. _**Using a Dockerfile:**_  We create a dockerimage with the command `build . -t <image name> ` <br>
 1. _**Using a Container:**_ `docker run -d --<name of container> <name of image>`
@@ -19,17 +19,17 @@ after we can check with the command `docker images` if the image is created.
 
 
 
-* # Push a Docker Image 
+* ## Push a Docker Image 
 To push your image to docker hub you can use `docker push yourusername/imagename`. <br>
 Pushing images allows you to share them with others, collaborate as a team and then automate the deployement of your application to various environments.<br> It is also used in case of data loss or system failure. 
 By pushing docker images contributors are allowed to acces and use the images easily.
 
 
-* # Run a Docker Container
+* ## Run a Docker Container
 Once a image is build you can urn a container based on the image useing the command `docker run -d -p 8080:3000 <image name>` <br>
 docker run is the command used to run the container,<br> **-d** is **detached mode**  and **-p 8080:3000** is for **portmapping**.<br> Docker tells to port 8080 to host the container on port 3000. <br>
 So if we browse to http://localhost:8080 , we send a request to the docker container that is hosted on port 3000. 
 
-* # More information about Docker Compose
+* ## More information about Docker Compose
 you can find more information about <_[Docker Compose](https://github.com/egonrenard/IT-landscape/wiki/Docker-Compose)_> here
 
