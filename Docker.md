@@ -1,5 +1,5 @@
  **Welcome to my Docker Wiki**
-# **Here you find all the information about following toppics:**
+# **Here you find all the information about following topics:**
 
 1. [Docker (Installation)](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started)
 1. [Dockerfile](Dockerfile)
