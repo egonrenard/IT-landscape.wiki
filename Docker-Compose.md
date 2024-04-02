@@ -47,14 +47,14 @@ After you can check with `docker compose version` if compose is installed correc
 
 
 
-* ## Some usefull commands:
-`docker-compose up` : all the services in the docker-compose.yml are started
-`docker-compose down` : stops & removes containers, networks and volumes that are created with docker-compose up
-`docker-compose ps` : shows the status of all services
-`docker-compose logs` : shows the logs of all the services
-`docker-compose restart` : restarts the services
-`docker-compose exec <service> <command>` : excecute a service on a container
-`docker-compose build` : builds a docker image of the services
+* ## Some usefull commands: <br>
+`docker-compose up` : all the services in the docker-compose.yml are started <br>
+`docker-compose down` : stops & removes containers, networks and volumes that are created with docker-compose up <br>
+`docker-compose ps` : shows the status of all services <br>
+`docker-compose logs` : shows the logs of all the services <br>
+`docker-compose restart` : restarts the services <br>
+`docker-compose exec <service> <command>` : excecute a service on a container <br>
+`docker-compose build` : builds a docker image of the services <br>
 
 
 
