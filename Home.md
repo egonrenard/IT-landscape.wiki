@@ -9,7 +9,7 @@ _the various topics that I will discuss on my repository are:_
 
 
 >## [CMS](https://github.com/egonrenard/IT-landscape/wiki/CMS)<br>
-> uitleg
+> This wiki is created to guide you through CMS
 
 
 > ## CV <br>
