@@ -31,7 +31,7 @@ This is a very basic example of a YAML file:
 
 * ## How to use Docker Compose
 First you need to install the Docker Compose plugin
-1. If you don't have Docker Desktop, install Docker Desktop first 
+1. If you don't have Docker Desktop, install Docker Desktop first <https://github.com/egonrenard/IT-landscape/wiki/Getting-Started>
 
 
 
