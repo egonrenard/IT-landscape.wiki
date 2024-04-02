@@ -1,4 +1,4 @@
-_**Welcome to my Docker Wiki**_
+_**Welcome to my wiki of Docker Images & Containers**_
 
 # **This page provides more information about<br> Docker Images & Containers!!**
 
