@@ -5,7 +5,7 @@
 This wike is created to provide guidance on using docker.
 
 ## [Dockerfile](Dockerfile)
-
+This page provides more information about a Dockerfile.
 
 ## [Docker image](Docker_image)
 
