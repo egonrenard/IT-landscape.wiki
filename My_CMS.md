@@ -1,1 +1,43 @@
-So what is a CMS?
+_**What is CMS & WordPress!!**_
+
+
+
+# This wike is created to provide information about WordPress.
+
+* ##  Installation
+1. First you can visit https://www.docker.com/products/docker-desktop/
+1. Create an account if you don't have one.
+1. Download Docker Desktop for your operating system
+1. Follow the installation guide
+1. Start Docker desktop.
+
+**If you are using windows home 10 you might encounter an error:**
+>   _**_docker desktop is unable to detect a hypervisor. Hardware assisted virtualization and data execution protection must be enabled in the bios._**_
+> >  There are 2 options to resolve this problem:
+> > 1. Go to **Control Panel > Program > Program and Features**.  Then click on **Turn Windows features on or off** . Then select **Hyper-v** and click **ok**
+> > 1. If you don't have this option you need to restart your computer and **open the bios**. Then go to **cpu** and activate the **option virtualization enable**
+
+* ## Getting started with Docker - tutorial
+If you are using docker for the first time, it is highly recommended to follow the tutorial
+1. Open Docker Desktop
+1. Type the following command in your terminal : `docker run -dp 80:80 docker/getting-started`
+1. Open your browser to : http://localhost/
+1. follow the various steps
+
+* ## Some useful Commands
+Here are some useful commands.
+1. `docker -version `- This command is used to get the currently installed version of Docker.
+1. `docker run `- This command is used to start a new Docker container from an image.
+1. `docker build <path to docker file>` - This command is used to build an image from a specified docker file.
+1. `docker ps` - This command is used to list all the running Docker containers.
+1. `docker stop <container id>` - This command is used to stop a running container. docker stop gives the container time to shutdown.
+1. `docker kill <container id>` - This command kills the container by stopping it immadiately. 
+1. `docker rm <container id>` - This command is used to remove a Docker container.
+1. `docker images` - This command is used to list all the docker images that are currently avaible on your system.
+1. `docker pull <image name>` - This command is used to download a Docker image from a registry
+1. `docker exec` - This command is used to execute a command in a running container
+1. `docker-compose` - This command is used to manage multi-container Docker applications.
+1. `docker push <username/image name>` - This command is used to push an image to the docker hub repository.
+
+* Next page <**_[Dockerfile](https://github.com/egonrenard/IT-landscape/wiki/Dockerfile)_**>
+
