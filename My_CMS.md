@@ -12,9 +12,9 @@ Therefore you don't need technical knowledge to build a website with a CMS.
 
 * ## WordPress
 WordPress is the absolute leader as the most used CMS in the world. Because it is the most used CMS Globally,
-and because i have heard alot about WordPress. I found online that WordPress is user-friendly and 
-additionally I saw that WordPress has many costomization options, allowing users to build any type of website.
-All these points made me chose to make a guide for WordPress
+and because i have heard alot about WordPress I wanted to delve into WordPress. I found online that WordPress is user-friendly and 
+additionally I saw that WordPress has many customization options, allowing users to build any type of website.
+All these points made me chose to make to create a guide for WordPress
 
 * ## WordPress
 
