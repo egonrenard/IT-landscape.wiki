@@ -13,3 +13,4 @@ Docker Images & Containers!!
 
 
 ## [Docker Compose](https://github.com/egonrenard/IT-landscape/wiki/Docker-Compose)
+This page provides more information about Docker Compose
