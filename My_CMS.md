@@ -17,7 +17,7 @@ additionally I saw that WordPress has many customization options, allowing users
 All these points made me chose to make to create a guide for WordPress
 
 * ## Coding Languages
-WordPress uses 4 main coding languages
+WordPress uses 5 main coding languages
 1. **HTML:** This is the one universal part of the web. Every page you see on the internet with content inside of it is makred up with some version of HTML
 1. **CSS:** Making HTML look good. This is the way that almost all modern webpages are styled with, it gives to the webpage a specific appearance
 
