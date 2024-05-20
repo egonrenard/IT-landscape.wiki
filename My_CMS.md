@@ -46,11 +46,11 @@ WordPress uses five main coding languages:
 
 1. **[Spotify For the Record](https://newsroom.spotify.com/)** : Everything Spotify: news, audiobooks, podcasts, and more.
 
-1. **[Sony Music](https://www.sonymusic.com/)** :
+1. **[Sony Music](https://www.sonymusic.com/)** : is a global record company known for producing, distributing and promoting music of various genres.
 
-1. **[Meta Newsroom](https://about.fb.com/news/)** :
+1. **[Meta Newsroom](https://about.fb.com/news/)** : This is the specific newsroom page of the social media platform Meta (Facebook)
 
-1. **[Microsoft News](https://news.microsoft.com/)** :
+1. **[Microsoft News](https://news.microsoft.com/)** : This is the newroom page of Microsoft Corporation. It provides users with news articles and posts from various sources.
 
 * Go to my WordPress Guide <**_[Dockerfile](https://github.com/egonrenard/IT-landscape/wiki/Dockerfile)_**>
 
