@@ -8,7 +8,7 @@ This wike is
 ## [Start with WordPress](Start-with-WordPress)
 
 
-## [My-WordPress-Page](My-WordPress-Page)
+## [My WordPress Page](My-WordPress-Page)
 
 
 
