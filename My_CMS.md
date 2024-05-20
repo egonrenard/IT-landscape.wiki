@@ -35,5 +35,21 @@ WordPress uses five main coding languages:
 
 1. **WPBakery Page Builder:** One of the most popular WordPress content editors that allows users to create and customize their web pages using a visual drag-and-drop interface. It is widely used because of its ease of use and flexibility, making it suitable for both beginners and experienced web developers. It comes with a range of pre-built templates and elements categorized by industry or niche, making it easy for users to select the one that best suits their website. 
 
+* ## Popular Websites using WordPress
+1. 1. [Time](https://time.com/)
+The Time magazine’s online powerhouse of content.
+
+1. 2. [TechCrunch](https://techcrunch.com/)
+One of the world’s most recognizable tech sites.
+
+1. [The PlayStation Blog](https://blog.playstation.com/)
+The source for Sony’s PlayStation universe.
+
+1. [Harvard University](https://www.harvard.edu/)
+The digital face of Harvard University’s legacy.
+
+1. [Spotify For the Record](https://newsroom.spotify.com/)
+Everything Spotify: news, audiobooks, podcasts, and more.
+
 * Go to my WordPress Guide <**_[Dockerfile](https://github.com/egonrenard/IT-landscape/wiki/Dockerfile)_**>
 
