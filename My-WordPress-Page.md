@@ -1,4 +1,4 @@
-# This wike is created to provide information about WordPress.
+# This page will show you what I created with WordPress
 
 * ##  CMS
 CMS stands for Content Management System, which is a system for managing the content of your website. It ensures that people who have no programming knowledge can still build and manage a website. Therefore, you don't need technical knowledge to build a website with a CMS.
