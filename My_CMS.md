@@ -36,15 +36,15 @@ WordPress uses five main coding languages:
 1. **WPBakery Page Builder:** One of the most popular WordPress content editors that allows users to create and customize their web pages using a visual drag-and-drop interface. It is widely used because of its ease of use and flexibility, making it suitable for both beginners and experienced web developers. It comes with a range of pre-built templates and elements categorized by industry or niche, making it easy for users to select the one that best suits their website. 
 
 * ## Popular Websites using WordPress
-1. **[Time](https://time.com/)** : The Time magazine’s online powerhouse of content.
+1. **[Time](https://time.com/)** : The Time magazine’s online powerhouse of content.This is one of the most influential weekly news magazines globally, known for its in-depth coverage of current affairs, politics, business, culture and more.
 
-1. **[TechCrunch](https://techcrunch.com/)** : One of the world’s most recognizable tech sites.
+1. **[TechCrunch](https://techcrunch.com/)** : One of the world’s most recognizable tech sites.It is a online publication focused on delivering news, analyses and insights about tech, startups and innovation.
 
-1. **[The PlayStation Blog](https://blog.playstation.com/)** : The source for Sony’s PlayStation universe.
+1. **[The PlayStation Blog](https://blog.playstation.com/)** : is a official blog run by Sony Interactieve Entertainement, dedicated to providing news, updates, announcements and insights related to the Playstation Gaming Platform.
 
-1. **[Harvard University](https://www.harvard.edu/)** : The digital face of Harvard University’s legacy.
+1. **[Harvard University](https://www.harvard.edu/)** : The digital face of Harvard University’s legacy. Harvard offers a wide range of undergraduate, graduate and professionals programs in various fields.
 
-1. **[Spotify For the Record](https://newsroom.spotify.com/)** : Everything Spotify: news, audiobooks, podcasts, and more.
+1. **[Spotify For the Record](https://newsroom.spotify.com/)** : Everything Spotify: Provides news, audiobooks, podcasts, and more.
 
 1. **[Sony Music](https://www.sonymusic.com/)** : is a global record company known for producing, distributing and promoting music of various genres.
 
