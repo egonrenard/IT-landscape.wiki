@@ -9,5 +9,5 @@
 > > **_[Docker Compose](https://github.com/egonrenard/IT-landscape/wiki/Docker-Compose)_**<br>
 
 >  [CMS](https://github.com/egonrenard/IT-landscape/wiki/CMS)
-> > **_[CMS & WordPress](My_CMS)_**<br>[CMS & WordPress](My_CMS)
+> > **_[CMS & WordPress](My_CMS)_**<br>
 > > **_[Start with WordPress](Start-with-WordPress)_**<br>
