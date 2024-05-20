@@ -1,4 +1,16 @@
 **# This is my main wiki for CMS**
 
-1. [CMS & WordPress](My_CMS)
-1. [Start with WordPress](Start-with-WordPress)
+# **Here you find all the information about CMS & WordPress:**
+
+## [CMS & WordPress](My_CMS)
+This wike is 
+
+## [Start with WordPress](Start-with-WordPress)
+
+
+## 
+
+
+
+## 
+
