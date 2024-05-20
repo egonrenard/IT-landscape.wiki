@@ -31,7 +31,7 @@ WordPress uses 4 main coding languages
 * ## Popular Editors
 1. **Classic Editor:** This is an official plugin maintained by the WordPress team that restores the previous WordPress editor and the Edit Post Screen. It makes it possible to use plugins that extend that screen, add old-style meta boxes or otherwise depend on the previous editor. 
 
-1.** Gutenberg Editor:** The editor is designed to make creating content on WordPress a more intuitive and flexible experience. The editor provides users with the ability to create visually stunning pages and posts using a block-based system. Rather than having to edit text and images in a single box, users can now add multiple blocks to create more dynamic pages. This means that users can add and arrange content with ease as they would with a page builder.
+1. **Gutenberg Editor:** The editor is designed to make creating content on WordPress a more intuitive and flexible experience. The editor provides users with the ability to create visually stunning pages and posts using a block-based system. Rather than having to edit text and images in a single box, users can now add multiple blocks to create more dynamic pages. This means that users can add and arrange content with ease as they would with a page builder.
 
 1. 
 
