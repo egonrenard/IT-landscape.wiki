@@ -14,3 +14,4 @@ you should be able to see in docker desktop the image </br>
 1. Once you pulled the image , you need to run the image with `docker run -p 8080:80 wordpress`</br>
 if it worked correctly, you should see a container running on docker desktop</br>
 ![Schermopname (14)](https://github.com/egonrenard/IT-landscape/assets/160498618/074cc96e-c2f5-4a84-9b5e-cc7e68719ad3)</br>
+1. Open your browser and go to http://localhost:8080/
