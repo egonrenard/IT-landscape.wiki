@@ -15,3 +15,5 @@ you should be able to see in docker desktop the image </br>
 if it worked correctly, you should see a container running on docker desktop</br>
 ![Schermopname (14)](https://github.com/egonrenard/IT-landscape/assets/160498618/074cc96e-c2f5-4a84-9b5e-cc7e68719ad3)</br>
 1. Open your browser and go to http://localhost:8080/
+If it is good you should see this screen 
+![Schermopname (15)](https://github.com/egonrenard/IT-landscape/assets/160498618/e4dd32ab-292c-45d0-8c8e-0f1cc21ab8e1)
