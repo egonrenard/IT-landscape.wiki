@@ -11,4 +11,6 @@ Make sure that you have installed Docker Desktop
 1. Open your terminal and use `docker pull wordpress`
 you should be able to see in docker desktop the image 
 ![Schermopname (13)](https://github.com/egonrenard/IT-landscape/assets/160498618/226967b6-21f2-42fb-a311-e0d26b7d986d)
-1. test
+1. Once you pulled the image , you need to run the image with `docker run -p 8080:80 wordpress`
+if it worked correctly, you should see a container running on docker desktop
+![Schermopname (14)](https://github.com/egonrenard/IT-landscape/assets/160498618/074cc96e-c2f5-4a84-9b5e-cc7e68719ad3)
