@@ -6,5 +6,5 @@ If you want to follow my steps, you first need to install Docker. If you don't k
 I recommand you to go to this [link](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started) and follow the steps. 
 
 
-* ## qfdq
-test
+* ## Getting Started
+Make sure that you have installed Docker Desktop
