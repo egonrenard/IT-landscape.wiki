@@ -8,3 +8,4 @@ I recommand you to go to this [link](https://github.com/egonrenard/IT-landscape/
 
 * ## Getting Started
 Make sure that you have installed Docker Desktop
+1. Open your terminal and use `docker pull wordpress`
