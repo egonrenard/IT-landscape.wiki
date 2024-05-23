@@ -12,5 +12,5 @@ You need a database to run the WordPress image
 Make sure that you have installed Docker Desktop
 1. Open your terminal and use `docker pull wordpress` </br>
 1. For WordPress we need a database so we are going to pull mysql `docker pull phpmyadmin` . mysql is an Open Source SQL database management system, is developed, distributed, and supported by Oracle Corporation.
-1. Then we will pull phpmyadmin with `docker pull mysql` . Phpmyadmin is a free software tool written in php, intended to handle the administration of [MySQL](https://www.mysql.com/) over the Web.
+1. Then we will pull phpmyadmin with `docker pull mysql` . Phpmyadmin is a free software tool written in php, intended to handle the administration of MYSQL over the Web.
 
