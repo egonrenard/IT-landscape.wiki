@@ -9,8 +9,7 @@ Because i'll be running a local webiste of wordpress i'm using the software XAMP
 You need a database to run the WordPress image
 
 * ## Getting Started
-Make sure that you have installed Docker Desktop. <br>
-I'll be use the terminal of visual studio code. Visual Studio Code is a free software that combines the simplicity of a source code editor with powerful developer tooling. <br>If you want to use it, you can download it [here](https://code.visualstudio.com/)
+Make sure that you have **installed Docker Desktop**. I'll be use the terminal of **visual studio code**.<br> Visual Studio Code is a free software that combines the simplicity of a source code editor with powerful developer tooling. If you want to use it, you can download it [here](https://code.visualstudio.com/)
 
 1. Open your terminal and use `docker pull wordpress` to pull the WordPress image
 
