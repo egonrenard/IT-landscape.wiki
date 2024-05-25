@@ -12,5 +12,8 @@ _the various topics that I will discuss on my repository are:_
 > This wiki is created to provide more information about WordPress
 
 
-> ## CV <br>
->  uitleg
+>## [MongoDB](https://github.com/egonrenard/IT-landscape/wiki/MongoDB)<br>
+> uitleg
+
+>## [CI/CD](https://github.com/egonrenard/IT-landscape/wiki/CI/CD)<br>
+> uitleg
