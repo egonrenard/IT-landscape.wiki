@@ -13,6 +13,7 @@
 > > **_[Start with WordPress](Start-with-WordPress)_**<br>
 > > **_[My WordPress Page](My-WordPress-Page)_**<br>
 
->  [CMS](https://github.com/egonrenard/IT-landscape/wiki/CMS)
+>  [MongoDB](https://github.com/egonrenard/IT-landscape/wiki/MongoDB)
 
->  [CMS](https://github.com/egonrenard/IT-landscape/wiki/CMS)
+>  [CI/CD](https://github.com/egonrenard/IT-landscape/wiki/CI/CD)
+
