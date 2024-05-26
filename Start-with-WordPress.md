@@ -19,5 +19,4 @@ Make sure that you have **installed Docker Desktop** and that the application is
 1. Then we want to create a docker-compose.yaml file. It specifies what images are required, what ports they need to expose, whether they have access to the host filesystem, what commands should be run when they start up, and so on. use the command `New-Item docker-compose.yaml`. <br>
 Inside this file you can put following settings:
 
-<code>
-<tab>test<tab>
+
