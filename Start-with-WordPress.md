@@ -20,7 +20,11 @@ Make sure that you have **installed Docker Desktop** and that the application is
 Inside this file you can put following settings:
 https://github.com/egonrenard/IT-landscape/blob/155c11979f855b2aeb8bcefbdc1116b6ab418a66/docker-compose.yaml#L1-L48
 1. After run the command `docker-compose up -d` . To check if it works fine you can run the command `docker ps`<br>
-You should see 2 containers. One container is running the mysql image and the other one should be running wordpress:latest
+You should see 3 containers. One container is running the mysql image, an other container is running phpymyadmin image and the last container is running the wordpress image. 
+1. Now you can open your browser and go to http://localhost:8000/.You should see the logo of wordpress and you can chose in what language you want to go on. <br>
+you can also go to http://localhost:8080/. this will bring a loginscreen for phpmyadmin and use login: wordpress psw: wordpress to log in. <bR>
+Here you can set up connections to your database. I'm not super familiar with phpmyadmin so i'll not explaining this part, but this way you know you can change administration options on http://localhost:8080/
+
 
 
   
