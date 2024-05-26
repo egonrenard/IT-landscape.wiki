@@ -18,8 +18,9 @@ Make sure that you have **installed Docker Desktop** and that the application is
 1.Once we pulled all the images we will create a directory where we will host our dockerfile. Navigate with your terminal to the folder where you want to save the directory and use the command `mkdir name-of-directory`
 1. Then we want to create a docker-compose.yaml file. It specifies what images are required, what ports they need to expose, whether they have access to the host filesystem, what commands should be run when they start up, and so on. use the command `New-Item docker-compose.yaml`. <br>
 Inside this file you can put following settings:
-
-https://github.com/egonrenard/IT-landscape/blob/94f9095ff8fe528261ff6484b5d5eea112bd0d33/docker-compose.yaml#L1-L33
+https://github.com/egonrenard/IT-landscape/blob/155c11979f855b2aeb8bcefbdc1116b6ab418a66/docker-compose.yaml#L1-L48
+1. After run the command `docker-compose up -d` . To check if it works fine you can run the command `docker ps`<br>
+You should see 2 containers. One container is running the mysql image and the other one should be running wordpress:latest
 
 
   
