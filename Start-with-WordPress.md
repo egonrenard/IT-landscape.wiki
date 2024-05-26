@@ -20,5 +20,6 @@ Make sure that you have **installed Docker Desktop** and that the application is
 Inside this file you can put following settings:
 
 https://github.com/egonrenard/IT-landscape/blob/d9904cd2f9cfb5ca62799d5c3ac52000c5f7afcd/docker-compose.yaml?#L1
+docker-compose.yaml
 
 
