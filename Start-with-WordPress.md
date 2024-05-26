@@ -24,7 +24,24 @@ You should see 3 containers. One container is running the mysql image, an other 
 1. Now you can open your browser and go to http://localhost:8000/.You should see the logo of wordpress and you can chose in what language you want to go on. <br>
 you can also go to http://localhost:8080/. this will bring a loginscreen for phpmyadmin and use login: wordpress psw: wordpress to log in. <bR>
 Here you can set up connections to your database. I'm not super familiar with phpmyadmin so i'll not explaining this part, but this way you know you can change administration options on http://localhost:8080/
+1. chose a language and go on. If it is the first time that you are loging on this container you need to give a title, username you can put admin , password will be automatic(do not change) and fill in your e-mail. Then click install WordPress.
+ 1. Now you are logged in your website. At the top you have a navigation bar.
+> ### **Your site name**. If you hover over you can chose dashbord, plugins or themes. <br>
+> > The **dashbord page** is a start page where you can control your WordPress Page, it is like a admin page. <br>
+> > The **Plugins page** is the page where you can manage all the installed plugins. You can add plugins on your WordPress page if you want.<bR>
+> > The **Themes page**  is the page where you can manage the appearance of your WordPress website. A theme determines the design and layout of your website.<br>
 
+> ### **Edit Site**. This allows users to make customizations to their website's layout, design and structure using a visual interface. <br>
+> > You can create templates, make a blog page and chose how many post per pages you want, change the header , make searh temrs, change the colors of the styles and so on. <br>
+
+> ### You also have a **comment button** . This will bring you to the page were you can control the comments made on your website. <br>You can accept, delete or move the comment to spam.`<br>
+
+
+> ### **New** is the last navigation topic
+> > **Post** will give you the chance to create a new post. You'll have to give it a title and so on<br>
+> > **Media** you will be able to load a file here on your website<br>
+> > **Page** will create a new webpage. You can choose from a pattern
+> > **user** will create a new user that can log in to your website. you can give roles to this user.<br> If you create this WordPress website for someone, you can create a user for him with the specific admin rules that you want to give to him.
 
 
   
