@@ -15,6 +15,6 @@ _the various topics that I will discuss on my repository are:_
 >## [MongoDB](https://github.com/egonrenard/IT-landscape/wiki/MongoDB)<br>
 > uitleg
 
->## [CI CD](https://github.com/egonrenard/IT-landscape/wiki/CI/CD)<br>
+>## [CI CD](https://github.com/egonrenard/IT-landscape/wiki/CI_CD)<br>
 
 
