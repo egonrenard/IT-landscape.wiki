@@ -8,13 +8,17 @@ So the first thing you should do before you start creating a website is go look 
 * ##  Create a website from Themes
 A WordPress theme is a collection of templates, code files and stylesheets that modify the way a WordPress website is displayed on the frond-end,
 withouth modifying the WordPress software. Some WordPress themes are bundled with a page builder for easy editing and customization.
-It is also good to know that some themes and with others you have to pay for some functionalities.
+It is also good to know that you have to pay for some some functionalities of the themes.
 
 Unless you're using a theme built by WordPress, the theme you use will most likely come with a drag-and-drop page builder. 
 Drag-and-drop page builders are popular because using one enables you to edit your content and alter your website appearance without needing to touch any files.
 
 Because it was the first time for me using WordPress I tried to built a website with a theme. The first theme that i activated, wasn't entirly free, so i switch themes to have all the functionalities.
 Here are some photos of a website that I created for my cv.
+![](https://github.com/egonrenard/IT-landscape/blob/c3b34a65e4cf592b8003967bc2c9392d00903f9f/Schermopname%20(16).png)
+![](https://github.com/egonrenard/IT-landscape/blob/c3b34a65e4cf592b8003967bc2c9392d00903f9f/Schermopname%20(17).png)
+![](https://github.com/egonrenard/IT-landscape/blob/c3b34a65e4cf592b8003967bc2c9392d00903f9f/Schermopname%20(19).png)
+
 
 
 * ## Create a website from scratch
