@@ -1,6 +1,6 @@
 ** This is my main wiki for CMS**
 
-# **Here you find all the information about CMS & WordPress:**
+### **Here you find all the information about CMS & WordPress:**
 
 ## [CMS & WordPress](My_CMS)
 This page is created to provide information about  CMS and WordPress.
