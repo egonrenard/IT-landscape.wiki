@@ -17,6 +17,7 @@ Because it was the first time for me using WordPress I tried to built a website 
 Here are some photos of a website that I created for my cv.
 ![](https://github.com/egonrenard/IT-landscape/blob/c3b34a65e4cf592b8003967bc2c9392d00903f9f/Schermopname%20(16).png)
 ![](https://github.com/egonrenard/IT-landscape/blob/c3b34a65e4cf592b8003967bc2c9392d00903f9f/Schermopname%20(17).png)
+![](https://github.com/egonrenard/IT-landscape/blob/c3b34a65e4cf592b8003967bc2c9392d00903f9f/Schermopname%20(18).png)
 ![](https://github.com/egonrenard/IT-landscape/blob/c3b34a65e4cf592b8003967bc2c9392d00903f9f/Schermopname%20(19).png)
 
 
