@@ -15,5 +15,5 @@
 
 >  [MongoDB](https://github.com/egonrenard/IT-landscape/wiki/MongoDB)
 
->  [CI/CD](https://github.com/egonrenard/IT-landscape/wiki/CI/CD)
+> [CI CD](https://github.com/egonrenard/IT-landscape/wiki/CI_CD)<br>
 
