@@ -5,7 +5,7 @@ _**Welcome to the Docker Compose Wiki!!**_
 
 
 * ## What is Docker Compose?
-<img src="https://github.com/egonrenard/IT-landscape/blob/main/docker-compose.png" width="600" height="150" align="right">
+<img src="https://github.com/egonrenard/IT-landscape/blob/main/docker-compose.png" width="500" height="150" align="right">
 Docker Compose is a tool that helps you define and share mulit-container applications. <br>
 With Docker Compose you can create a YAML file to define the services and with a single command you can spin everything up or tear it all down. <br>
 Compose simplifies the control of your entire application stack, making it easy to manage services, networks and volumes in a single YAML configuration file.<br>
