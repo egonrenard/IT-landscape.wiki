@@ -19,7 +19,7 @@ Before 2013 DotCloud was focussed on democratizing the underlying software conta
 In 2013 Hykes demoed Docker at PyCon, where he explained that Docker was created because developers kept asking for the underlying technology powering the DotCloud platform. This is how Docker started to grow.
 
 * ## What can I use Docker for?
-<img src="https://github.com/egonrenard/IT-landscape/blob/main/docker_use.png" width="200" height="400" align="left" >
+<img src="https://github.com/egonrenard/IT-landscape/blob/main/docker_use.png" width="300" height="300" align="left" >
 Docker streamlines the development lifecycle by allowing developers to work in standardized environments using local containers which provide your applications and services. Containers are great for continuous integration and continuous delivery (CI/CD) workflows.
 
 
