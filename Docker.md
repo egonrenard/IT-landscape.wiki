@@ -5,14 +5,13 @@
 What is Docker?
 
 ## [Docker (Installation)](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started)
-This wike is created to provide guidance on using docker.
+How to start with Docker?
 
 ## [Dockerfile](Dockerfile)
-This page provides more information about a Dockerfile.
+What is a dockerfile and how to use it?
 
 ## [Docker image](Docker_image)
-This page provides more information about
-Docker Images & Containers!!
+This page provides more information about Docker Images & Containers!!
 
 
 ## [Docker Compose](https://github.com/egonrenard/IT-landscape/wiki/Docker-Compose)
