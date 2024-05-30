@@ -21,10 +21,10 @@ _**Welcome to my Docker wiki!!**_
 
 * ## Getting started with Docker - tutorial
 If you are using docker for the first time, it is highly recommended to follow the tutorial
-1. Open Docker Desktop<img src="https://github.com/egonrenard/IT-landscape/blob/main/docke-desktop.webp" width="400" height="300" align="right">If you open Docker Desktop you should see this screen. At the left you have a navigation bar where you can go to container, images, volumes or builds
+1. Open Docker Desktop<img src="https://github.com/egonrenard/IT-landscape/blob/main/docke-desktop.webp" width="400" height="300" align="right"><br>If you open Docker Desktop you should see this screen.<br> At the left you have a navigation bar where you can go to container, images, volumes or builds
 1. Type the following command in your terminal : `docker run -dp 80:80 docker/getting-started`
 1. Open your browser to : http://localhost/
-1. follow the various steps
+1. follow the various steps<br><br>
 
 * ## Some useful Commands
 Here are some useful commands.
