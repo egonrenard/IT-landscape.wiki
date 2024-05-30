@@ -6,7 +6,7 @@ _**Welcome to my Docker Introduction**_
 
 * ## What is Docker?
 
-Docker is a platform that allows developers to package applications and their dependencies into containers, wich can then be run consistently across different environments. Docker works by providing a standard way to run your code. Docker is an operating system for containers. This makes it easier to create, deploy and run applications by using these containers.<br>
+Docker is a platform that allows developers to package applications and their dependencies into containers,<br> wich can then be run consistently across different environments. Docker works by providing a standard way to run your code.<br> Docker is an operating system for containers. This makes it easier to create, deploy and run applications by using these containers.<br>
 These containers can be excecuted on any system that has docker installed, regardless of the underlying infrastructure. 
 
 
