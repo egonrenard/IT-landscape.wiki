@@ -3,7 +3,7 @@ _**Welcome to my Docker wiki!!**_
 
 
 # This wike is created to provide guidance on using docker.
-<img src="https://github.com/egonrenard/IT-landscape/blob/main/docke-desktop.webp" width="300" height="150">
+<img src="https://github.com/egonrenard/IT-landscape/blob/main/docke-desktop.webp" width="500" height="400">
 
 
 * ##  Installation
