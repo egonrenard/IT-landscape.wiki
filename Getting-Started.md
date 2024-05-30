@@ -3,7 +3,7 @@ _**Welcome to my Docker wiki!!**_
 
 
 # This wike is created to provide guidance on using docker.
-<img src="https://github.com/egonrenard/IT-landscape/blob/main/docke-desktop.webp" width="700" height="400">
+<img src="https://github.com/egonrenard/IT-landscape/blob/main/Docker-Desktop-Enterprise.jpg" width="700" height="400">
 
 
 * ##  Installation
@@ -21,6 +21,7 @@ _**Welcome to my Docker wiki!!**_
 
 * ## Getting started with Docker - tutorial
 If you are using docker for the first time, it is highly recommended to follow the tutorial
+<img src="https://github.com/egonrenard/IT-landscape/blob/main/docke-desktop.webp" width="700" height="400">
 1. Open Docker Desktop
 1. Type the following command in your terminal : `docker run -dp 80:80 docker/getting-started`
 1. Open your browser to : http://localhost/
