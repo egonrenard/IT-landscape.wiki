@@ -3,6 +3,7 @@ _**Welcome to my Docker wiki!!**_
 
 
 # This wike is created to provide guidance on using docker.
+https://github.com/egonrenard/IT-landscape/blob/main/docke-desktop.webp
 
 * ##  Installation
 1. First you can visit https://www.docker.com/products/docker-desktop/
