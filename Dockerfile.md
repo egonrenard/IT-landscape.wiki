@@ -11,7 +11,7 @@ The Dockerfile is essentially the instructions to build an image.<br> One of the
 * ## How to use the Dockerfile?
 To use a Dockerfile on your computer you can either create one yourself, download one from your repository or copy one.
 1. _**Create one:**_ The easiest way is to create a file, without extension, with the name Dockerfile. In this file you put in the commands that you want to use.
-1. _**Download:**_ For cloning a Dockerfile or repository you need to have git installed! After you need to open your terminal and go to the folder where you want to clone the repository to and use `git clone <repository url>`. 
+1. _**Download:**_ For cloning a Dockerfile or repository you need to have [git](https://gitforwindows.org/)  installed!After you need to open your terminal and go to the folder where you want to clone the repository to and use `git clone <repository url>`. 
 
 * ## Some examples of a Dockerfile
 > using a text editor or code editor to open a dockerfile you will see something like this:
