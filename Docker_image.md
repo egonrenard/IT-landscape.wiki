@@ -9,6 +9,7 @@ Docker Images act as a starting point and contain application code, libraries, t
 Once a container is created, a writable layer is added on top of the image , allowing a user to make changes.<br><br>
 So an image is a executable package that contains everything needed to run a piece of software, serving as the basis for Docker Containers.
 
+* ## What is a Docker Container?
 
 
 * ## Create a Docker Image
