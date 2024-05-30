@@ -1,7 +1,7 @@
  **Welcome to my Docker Wiki**
 ### **Here you find all the information about following topics:**
 
-## [Introduction] (https://github.com/egonrenard/IT-landscape/wiki/Docker-Introduction)
+## [Introduction](https://github.com/egonrenard/IT-landscape/wiki/Docker-Introduction)
 What is Docker?
 
 ## [Docker (Installation)](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started)
