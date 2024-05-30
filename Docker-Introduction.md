@@ -21,4 +21,4 @@ In 2013 Hykes demoed Docker at PyCon, where he explained that Docker was created
 * ## Go to:
 Docker : https://www.docker.com/
 
-* Next page <**_[Installation]([Docker (Installation)](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started)_**>
+* Next page <**[Docker (Installation)](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started)**>
