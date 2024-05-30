@@ -10,6 +10,10 @@ Once a container is created, a writable layer is added on top of the image , all
 So an image is a executable package that contains everything needed to run a piece of software, serving as the basis for Docker Containers.
 
 * ## What is a Docker Container?
+Containers are an abstraction that packages code and dependencies together. Multiple containers can run on the same machine and share the OS kernel with other containers, each running as isolated processes in user space.
+
+Docker Containers provide a way to get a grip on software. You can use Docker to wrap up an application in such a way that its deployment and runtime to expose it on a network, how to manage its use of storage and memory and in a way that is consistent across all “containerized” apps. You can run your Docker container on a Linux or Windows host as long as it has the Docker runtime installed.
+
 
 
 * ## Create a Docker Image
