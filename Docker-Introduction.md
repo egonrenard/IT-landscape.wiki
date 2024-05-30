@@ -10,11 +10,11 @@ Docker is a platform that allows developers to package applications and their de
 These containers can be excecuted on any system that has docker installed, regardless of the underlying infrastructure. 
 
 * ## The history of Docker?
-<img src="https://github.com/egonrenard/IT-landscape/blob/main/chronology.jpg" width="300" height="150"><br>
-<p align="right>What we know as Docker started out as a platform as a service PaaS in 2008 by Solomon Hykes with the name DotCloud.<br>
+<img src="https://github.com/egonrenard/IT-landscape/blob/main/chronology.jpg" width="300" height="150" align="right" ><br>
+What we know as Docker started out as a platform as a service PaaS in 2008 by Solomon Hykes with the name DotCloud.<br>
 Before 2013 DotCloud was focussed on democratizing the underlying software containers that were running on there platform. 
 
-In 2013 Hykes demoed Docker at PyCon, where he explained that Docker was created because developers kept asking for the underlying technology powering the DotCloud platform. This is how Docker started to grow.</p>
+In 2013 Hykes demoed Docker at PyCon, where he explained that Docker was created because developers kept asking for the underlying technology powering the DotCloud platform. This is how Docker started to grow.
 
 
 
