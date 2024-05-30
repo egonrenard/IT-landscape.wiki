@@ -2,7 +2,7 @@ _**Welcome to my Docker Introduction**_
 
 
 # Here I will give an introduction of docker
-<img src="https://github.com/egonrenard/IT-landscape/blob/f90c369c5a3e25370a214145bfde4e888d89f7ee/Docker-Logo.png" width="200" height="100">
+<img src="https://github.com/egonrenard/IT-landscape/blob/f90c369c5a3e25370a214145bfde4e888d89f7ee/Docker-Logo.png" width="300" height="150">
 
 * ## What is Docker?
 
