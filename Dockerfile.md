@@ -4,12 +4,12 @@ _**Welcome to my wiki of Dockerfile!!**_
 
 
 * ## What is a Dockerfile?
-<img src="https://github.com/egonrenard/IT-landscape/blob/main/docker-file-uitleg.png" width="400" height="320" align="left">
+<img src="https://github.com/egonrenard/IT-landscape/blob/main/docker-file-uitleg.png" width="400" height="200" align="left">
 A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image.
 The Dockerfile is essentially the instructions to build an image.<br> One of the advantages of using a Dockerfile is that the automatic builds ensure you have the latest version avaible.<br> This is good for the security as you don't want to install any vulnerable software.
 
 * ## How to use the Dockerfile?
-<img src="https://github.com/egonrenard/IT-landscape/blob/main/dockerfile.png" width="300" height="300" align="right">
+<img src="https://github.com/egonrenard/IT-landscape/blob/main/dockerfile.png" width="300" height="200" align="right">
 To use a Dockerfile on your computer you can either create one yourself, download one from your repository or copy one.
 1. _**Create one:**_ The easiest way is to create a file, without extension, with the name Dockerfile. In this file you put in the commands that you want to use.
 1. _**Download:**_ For cloning a Dockerfile or repository you need to have [git](https://gitforwindows.org/)  installed!  After you need to open your terminal and go to the folder where you want to clone the repository to and use `git clone <repository url>`. 
