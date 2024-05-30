@@ -11,5 +11,5 @@ These containers can be excecuted on any system that has docker installed, regar
 
 * ## What is Docker?
 
-* ## Some usefull links:
-docker : https://www.docker.com/
+* ## Go to:
+Docker : https://www.docker.com/
