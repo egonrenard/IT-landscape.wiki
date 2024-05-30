@@ -6,8 +6,9 @@ _**Welcome to my Docker Introduction**_
 
 * ## What is Docker?
 
-Docker is a platform that allows developers to package applications and their dependencies into containers, wich can then be run consistently across different environments. This makes it easier to create, deploy and run applications by using these containers.<br>
+Docker is a platform that allows developers to package applications and their dependencies into containers, wich can then be run consistently across different environments. Docker works by providing a standard way to run your code. Docker is an operating system for containers. This makes it easier to create, deploy and run applications by using these containers.<br>
 These containers can be excecuted on any system that has docker installed, regardless of the underlying infrastructure. 
+
 
 * ## The history of Docker?
 <img src="https://github.com/egonrenard/IT-landscape/blob/main/chronology.jpg" width="400" height="200" align="right" ><br>
@@ -15,6 +16,10 @@ What we know as Docker started out as a platform as a service PaaS in 2008 by So
 Before 2013 DotCloud was focussed on democratizing the underlying software containers that were running on there platform. 
 
 In 2013 Hykes demoed Docker at PyCon, where he explained that Docker was created because developers kept asking for the underlying technology powering the DotCloud platform. This is how Docker started to grow.
+
+* ## What can I use Docker for?
+Docker streamlines the development lifecycle by allowing developers to work in standardized environments using local containers which provide your applications and services. Containers are great for continuous integration and continuous delivery (CI/CD) workflows.
+
 
 
 
