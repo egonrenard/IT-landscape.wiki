@@ -2,7 +2,7 @@
 
 ### **Here you find all the information about MongoDB:**
 
-## [Introductions MongoDB](MongoDb_introduction)
+## [Introduction MongoDB](MongoDb_introduction)
 This is a short intruduction about MongoDb
 
 ## [How to start](Mongodb_start)
