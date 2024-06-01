@@ -29,8 +29,8 @@ after we can **check** with the command `docker images` if the image is created.
 
 
 * ## Push a Docker Image 
-Before you can push an image to docker, you need to be logged in.<bR> You can create a account on docker and then you'll have to log in on your device, you can use this command `docker login`. <br> The terminal will ask your login name & password.<br> <img src="https://github.com/egonrenard/IT-landscape/blob/56b917baa8d08994cebd8118d27931b9c8fa3eea/docker_push.png"> <br>
-Once you are logged in you can push your image to docker hub with `docker push yourusername/imagename`. <br>
+Before you can push an image to docker, you need to be logged in.<bR> You can create a account on docker and then you'll have to log in on your device, you can use this command `docker login`. <br> The terminal will ask your login name & password.<br> <img src="https://github.com/egonrenard/IT-landscape/blob/56b917baa8d08994cebd8118d27931b9c8fa3eea/docker_login.png"> <br>
+Once you **are logged in** you can push your image to docker hub with `docker push imagename`. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/56b917baa8d08994cebd8118d27931b9c8fa3eea/docker_push.png" width=60% height=60%> <br><br>
 Pushing images allows you to share them with others, collaborate as a team and then automate the deployement of your application to various environments.<br> It is also used in case of data loss or system failure. 
 By pushing docker images contributors are allowed to acces and use the images easily.
 
