@@ -7,4 +7,4 @@ _**Welcome to my Docker Introduction**_
 * ##  What is CMS
 CMS stands for Content Management System, which is a system for managing the content of your website. It ensures that people who have no programming knowledge can still build and manage a website. Therefore, you don't need technical knowledge to build a website with a CMS.
 
-Next page <**[Docker (Installation)](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started)**>
+Next page <**[CMS & WordPress](My_CMS)**>
