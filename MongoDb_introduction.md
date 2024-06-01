@@ -8,11 +8,13 @@ _**Welcome to my MongoDB Introduction**_
 MongoDb is a NoSQL database, this are databases that provides a mechanism for storage and retrieval of data that doesn't required a fixed schema or relational modal. <br>These databases are designed to handle and store large volumes of unstructerd or semi-structered data. <br>
 
 NoSQL databases are classified into 4 main categories. Document database, key-value stores, column-family stores and graph databases. MongoDB is a document database with the scalability and flexibility that is designed to store, manage and retrieve data in a flexible, scalable and high-performance manner.<br>
+
 This model is simple for developers to learn and use, while still providing all the capabilities needed to meet the most complex requirements at any scale. MongoDB stores data in a JSON-like format what allows users for more flexible data modles and easier integration with modern web development frameworks. <br>
 
-
 * ## The history of MongoDb?
+MongoDB was created by Dwight Merriman and Eliot Horowitz. They were both working as developers at DoubleClick. While working on a project to manage large amounts of data across mulitple data centers, they found that traditional relational databases didn't provide the performance and scalability they needed. So they decided to build their own database system,  MongoDB.
 
+Because of it flexibility, scalability and ease tu use it gained alot of popularity among developers. Also because MongoDb has a wide range of features, including support for indexing, replication, sharing and aggregation.
 
 * ## What can I use MongoDb for?
 
