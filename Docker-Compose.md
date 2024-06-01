@@ -33,12 +33,9 @@ This is a very basic example of a YAML file:
 >       &emsp;&emsp; `sweets: raisins` <br>
 
 * ## Install Docker Compose
-_If you have already installed Docker Desktop for windows or Docker toolbox then you don't need to do a separate installation for docker compose._<br>
-<br>
-First you need to install the Docker Compose plugin
-1. If you don't have Docker Desktop, **install Docker Desktop** first <[install Docker](https://github.com/egonrenard/IT-landscape/wiki/Docker)>
-1. Install the compose plugin:
-u can do this these commands `sudo apt-get update` &` sudo apt-get install docker-compose-plugin` <br>
+_If you have already installed Docker Desktop for windows or Docker toolbox then** you don't need to** do a separate installation for docker compose._<br>
+<br> You can check if you have docker-compose with the command:  `docker-compose --version` <br> <img src="https://github.com/egonrenard/IT-landscape/blob/a5ec1d05319836d322624e7224412bc61f34b540/docker_compose_version.png"> br>
+If you want to install docker-compose manually you need to do the command: <br> `Start-BitsTransfer -Source "https://github.com/docker/compose/releases/download/v2.17.2/docker-compose-Windows-x86_64.exe" -Destination $Env:ProgramFiles\Docker\docker-compose.exe` <br> <img src="https://github.com/egonrenard/IT-landscape/blob/a5ec1d05319836d322624e7224412bc61f34b540/intstall_dockercompose.png"> br>
 After you can check with `docker compose version` if compose is installed correctly
 
 * ## Set up Docker Compose.
