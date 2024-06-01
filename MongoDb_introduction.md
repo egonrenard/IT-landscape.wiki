@@ -20,11 +20,11 @@ Because of it flexibility, scalability and ease tu use it gained alot of popular
 MongoDB was built for people building internet and business applications who need to evolve quickly. Companies and development teams of all sizes are using MongoDb for a wide variety of reasons. MongoDb helps for faster developing software applications that handle data of all sorts. 
 
 Some examples of companies that are using MongoDb are: 
-* **[Ebay]()** : 
-* **[Toyota]()** : 
-* **[Cisco]()** : 
-* **[FEMA]()** : 
-* **[SEO]()** : 
+* **[Ebay](https://www.ebay.be/)** : eBay is a well-known multinational e-commerce platform that enables individuals and businesses to buy and sell various goods and services online
+* **[Toyota](https://nl.toyota.be/)** : It is one of the largest automobile manufacturers in the world 
+* **[Cisco](https://www.cisco.com/c/nl_be/index.html)** : It's primarily known for its networking hardware, software, and telecommunications equipment.
+* **[FEMA](https://www.fema.gov/)** : It is an agency of the United States Department of Homeland Security (DHS), established to coordinate the federal government's response to natural and man-made disasters that overwhelm the resources of local and state authorities.
+* **[FACEIT](https://www.faceit.com/)** : FACEIT is a popular online platform and community for competitive gaming. 
 
 
 
