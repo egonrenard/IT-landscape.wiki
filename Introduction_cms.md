@@ -18,5 +18,5 @@ CMS stands for **C**ontent **M**anagement **S**ystem, which is a system for mana
 * **[Joomla](https://www.joomla.org/)** : works great as a content management system for a website. Again, the software provides access to the source code and many add-ons. 
 * **[Magento](https://business.adobe.com/be_nl/products/magento/magento-commerce.html)** : popular store script distinguished by a comprehensive platform. It is ideal for managing a store with a large number of products. A large community supports them. 
 * **[Blogger](https://www.blogger.com/about/?bpli=1)** <img src"https://github.com/egonrenard/IT-landscape/blob/920f0ae0f70ac563c54ec1f358db12ca57a4628f/wordpress_icon.jpg"> :  This is software for blog websites (free). Ideal for beginner bloggers. 
-<img src"<img src"https://github.com/egonrenard/IT-landscape/blob/920f0ae0f70ac563c54ec1f358db12ca57a4628f/wordpress_icon.jpg">
+<img src"github.com/egonrenard/IT-landscape/blob/920f0ae0f70ac563c54ec1f358db12ca57a4628f/wordpress_icon.jpg">
 ### Next page <**[CMS & WordPress](My_CMS)**>
