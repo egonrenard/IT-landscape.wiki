@@ -11,6 +11,14 @@ But before we start with this, lets search for the official mongodb container im
 1. Save your docker-compose file and run the `command docker-compose up -d` . Make sure you are in the mongodb folder. <img src ="https://github.com/egonrenard/IT-landscape/blob/a37b623b6e025d9f05b17684b96ce2f11a5f79ae/command_mongodb_up.png">
 1. Check if the container is running. You can do this with the command `docker ps`<img src="https://github.com/egonrenard/IT-landscape/blob/a37b623b6e025d9f05b17684b96ce2f11a5f79ae/mongodb_ps.png"><br> or go in docker desktop and look at the containers tab. <img src="https://github.com/egonrenard/IT-landscape/blob/a37b623b6e025d9f05b17684b96ce2f11a5f79ae/mongodb_container.png">
 
+Our MongoDb container is running now. Now you can start to interact with it.
+1. We can then run the command `docker exec -it mongodb bash` . This will open a bash terminal inside powershell to interact with the mongodb container.<br> <img src="https://github.com/egonrenard/IT-landscape/blob/b049441b88f53e546ba7c177313f22868d976790/mongosh.png">
+1. Now use the command `mongosh --host localhost --port 27017` <br><img src="https://github.com/egonrenard/IT-landscape/blob/b049441b88f53e546ba7c177313f22868d976790/mongosh.png">
+1. Now you can communicate with the database. You can do the command `use food`<br> Notice that you are now on the database food.<img src="https://github.com/egonrenard/IT-landscape/blob/b049441b88f53e546ba7c177313f22868d976790/switch_db.png">
+
+
+
+
 
 
 * ##  You can also use MongoDb Atlas
