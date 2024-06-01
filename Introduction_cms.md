@@ -8,7 +8,7 @@ _**Welcome to my Docker Introduction**_
 CMS stands for Content Management System, which is a system for managing the content of your website. It ensures that people who have no programming knowledge can still build and manage a website. Therefore, you don't need technical knowledge to build a website with a CMS.
 
 * ##  Diffrent types of CMS
-* **Open Source ** : a system with access to files and source code so that you can manage content, change the templates, and generally customize the page to your needs.
+* **Open Source** : a system with access to files and source code so that you can manage content, change the templates, and generally customize the page to your needs.
 * **Subscription system** (SaaS)  : software that many customers share, so they do not have access to the code of the site. It is possible to interfere with the template appearance and basic content management system.
 * **PrestaShop** : is one of the most popular CMS systems for companies to manage their online stores (e-commerce business). The application has an extensive panel and a large number of valuable features.
 
