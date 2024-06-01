@@ -13,10 +13,9 @@ CMS stands for **C**ontent **M**anagement **S**ystem, which is a system for mana
 * **PrestaShop** : is one of the most popular CMS systems for companies to manage their online stores (e-commerce business). The application has an extensive panel and a large number of valuable features.
 
 ## The most popular CMS tools:
-* **[Drupal](https://www.drupal.org/)** : This allows you to make various modifications and efficiently manage the site through an extensive administration panel.
-* **[WordPress](https://wordpress.com/nl/)** : it is intuitive and easy to use. A vast number of free themes and plugins are available. 
-* **[Joomla](https://www.joomla.org/)** : works great as a content management system for a website. Again, the software provides access to the source code and many add-ons. 
-* **[Magento](https://business.adobe.com/be_nl/products/magento/magento-commerce.html)** : popular store script distinguished by a comprehensive platform. It is ideal for managing a store with a large number of products. A large community supports them. 
-* **[Blogger](https://www.blogger.com/about/?bpli=1)** :  This is software for blog websites (free). Ideal for beginner bloggers. 
-<img src="https://github.com/egonrenard/IT-landscape/blob/920f0ae0f70ac563c54ec1f358db12ca57a4628f/wordpress_icon.jpg" width="30" height="30">
+* **[Drupal](https://www.drupal.org/)** <img src="https://github.com/egonrenard/IT-landscape/blob/920f0ae0f70ac563c54ec1f358db12ca57a4628f/wordpress_icon.jpg" width="30" height="30">: This allows you to make various modifications and efficiently manage the site through an extensive administration panel.
+* **[WordPress](https://wordpress.com/nl/)** <img src="https://github.com/egonrenard/IT-landscape/blob/920f0ae0f70ac563c54ec1f358db12ca57a4628f/wordpress_icon.jpg" width="30" height="30">: it is intuitive and easy to use. A vast number of free themes and plugins are available. 
+* **[Joomla](https://www.joomla.org/)** <img src="https://github.com/egonrenard/IT-landscape/blob/920f0ae0f70ac563c54ec1f358db12ca57a4628f/wordpress_icon.jpg" width="30" height="30">: works great as a content management system for a website. Again, the software provides access to the source code and many add-ons. 
+* **[Magento](https://business.adobe.com/be_nl/products/magento/magento-commerce.html)** <img src="https://github.com/egonrenard/IT-landscape/blob/920f0ae0f70ac563c54ec1f358db12ca57a4628f/wordpress_icon.jpg" width="30" height="30">: popular store script distinguished by a comprehensive platform. It is ideal for managing a store with a large number of products. A large community supports them. 
+* **[Blogger](https://www.blogger.com/about/?bpli=1)** <img src="https://github.com/egonrenard/IT-landscape/blob/920f0ae0f70ac563c54ec1f358db12ca57a4628f/wordpress_icon.jpg" width="30" height="30">:  This is software for blog websites (free). Ideal for beginner bloggers. <br>
 ### Next page <**[CMS & WordPress](My_CMS)**>
