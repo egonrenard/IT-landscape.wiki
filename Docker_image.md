@@ -36,9 +36,10 @@ By pushing docker images contributors are allowed to acces and use the images ea
 
 
 * ## Run a Docker Container
-Once a image is build you can urn a container based on the image useing the command `docker run -d -p 8080:3000 <image name>` <br>
+Once a image is build you can urn a container based on the image useing the command `docker run -d -p 8080:3000 <image name>` <br><img src="https://github.com/egonrenard/IT-landscape/blob/89b1980ed59b19979f7383ba0ad06d5b2036d75b/docker_run_wordpress_image.png">
 docker run is the command used to run the container,<br> **-d** is **detached mode**  and **-p 8080:3000** is for **portmapping**.<br> Docker tells to port 8080 to host the container on port 3000. <br>
-So if we browse to http://localhost:8080 , we send a request to the docker container that is hosted on port 3000. 
+So if we browse to http://localhost:8080 , we send a request to the docker container that is hosted on port 3000. <br>
+If your container is running you should see this in docker desktop <br> <img src="https://github.com/egonrenard/IT-landscape/blob/e92b2bb44647a0af19a4e22ec64361b2f98bcc37/docker_container_running.png">
 
 * ## More information about Docker Compose
 you can find more information about <_[Docker Compose](https://github.com/egonrenard/IT-landscape/wiki/Docker-Compose)_> here
