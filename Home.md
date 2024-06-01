@@ -11,9 +11,9 @@ _the various topics that I will discuss on my repository are:_
 > This wiki is created to provide more information about WordPress
 
 
->## [MongoDB](https://github.com/egonrenard/IT-landscape/wiki/MongoDB)<br>
+>## [ <img src="https://github.com/egonrenard/IT-landscape/blob/ec6c9b7ede25c126f0c580625947989c606d4c86/mongodb.png" width="200" height="100">](https://github.com/egonrenard/IT-landscape/wiki/MongoDB)<br>
 > uitleg
 
->## [CI CD](https://github.com/egonrenard/IT-landscape/wiki/CI_CD)<br>
+>## [ <img src="https://github.com/egonrenard/IT-landscape/blob/ec6c9b7ede25c126f0c580625947989c606d4c86/cicd.png" width="200" height="100">](https://github.com/egonrenard/IT-landscape/wiki/CI_CD)<br>
 
 
