@@ -12,7 +12,7 @@ CMS stands for Content Management System, which is a system for managing the con
 * **Subscription system** (SaaS)  : software that many customers share, so they do not have access to the code of the site. It is possible to interfere with the template appearance and basic content management system.
 * **PrestaShop** : is one of the most popular CMS systems for companies to manage their online stores (e-commerce business). The application has an extensive panel and a large number of valuable features.
 
-The most popular CMS tools:
+* ## The most popular CMS tools:
 * **WordPress** : it is intuitive and easy to use. A vast number of free themes and plugins are available.
 * **Joomla** = works great as a content management system for a website. Again, the software provides access to the source code and many add-ons.
 * **Drupal** : This allows you to make various modifications and efficiently manage the site through an extensive administration panel.
