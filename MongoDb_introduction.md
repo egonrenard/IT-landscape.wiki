@@ -16,7 +16,16 @@ MongoDB was created by Dwight Merriman and Eliot Horowitz. They were both workin
 
 Because of it flexibility, scalability and ease tu use it gained alot of popularity among developers. Also because MongoDb has a wide range of features, including support for indexing, replication, sharing and aggregation.
 
-* ## What can I use MongoDb for?
+* ## Who uses MongoDB?
+MongoDB was built for people building internet and business applications who need to evolve quickly. Companies and development teams of all sizes are using MongoDb for a wide variety of reasons. MongoDb helps for faster developing software applications that handle data of all sorts. 
+
+Some examples of companies that are using MongoDb are: 
+* [Ebay : 
+* Toyota : 
+* Cisco : 
+* FEMA : 
+* SEO : 
+
 
 
 ### Next page <**[Start with MongoDb](Mongodb_start)**>
