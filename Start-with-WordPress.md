@@ -13,7 +13,7 @@ Make sure you have **installed Docker Desktop** and that the application is runn
 <img src="https://github.com/egonrenard/IT-landscape/blob/c90d77d58a9a0d49792dd70af201538eb5f6ff1d/dockerpull_mysql.png"><br>
 1. Then we will pull phpMyAdmin with docker pull `phpmyadmin docker pull mysql` . phpMyAdmin is a free software tool written in PHP, intended to handle the administration of MySQL over the web.<br>
 <img src="https://github.com/egonrenard/IT-landscape/blob/c90d77d58a9a0d49792dd70af201538eb5f6ff1d/dockerpull_phpmyadmin.png"><br>
-1.Once we have pulled all the images, we will create a directory where we will host our Dockerfile. Navigate with your terminal to the folder where you want to save the directory and use the command `mkdir name-of-directory`<br><img src="https://github.com/egonrenard/IT-landscape/blob/e097c6d7ab49cf87129fe1785578cb215a5dc9dd/docker_pull_command.png"><br>
+1. Once we have pulled all the images, we will create a directory where we will host our Dockerfile. Navigate with your terminal to the folder where you want to save the directory and use the command `mkdir name-of-directory`<br><img src="https://github.com/egonrenard/IT-landscape/blob/e097c6d7ab49cf87129fe1785578cb215a5dc9dd/docker_pull_command.png"><br>
 
 1. Next, create a docker-compose.yaml file. IIt specifies what images are required, what ports they need to expose, whether they have access to the host filesystem, what commands should be run when they start up, and so on. Use the command`New-Item docker-compose.yaml`. <br>
 Inside this file, you can put the following settings:
