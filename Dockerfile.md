@@ -29,7 +29,7 @@ To use a Dockerfile on your computer you can either create one yourself, downloa
 > > CMD ["npm","start"]<br><br>
 > > FROM node:14-alpine3.16<br>
 > > WORKDIR /app<br>
-> > COPY ..<br>
+> > COPY . .<br>
 > > RUN npm install<br>
 > > CMD ["npm","start"]<br>
 
