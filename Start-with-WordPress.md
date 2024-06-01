@@ -29,9 +29,8 @@ You should see three containers. One container is running the MySQL image, anoth
 
 >  **Edit Site** : This allows users to make customizations to their website's layout, design, and structure using a visual interface. You can create templates, make a blog page, choose how many posts per page you want, change the header, set search terms, change the colors of styles, and so on. <br>
 
->  **Comments:** : This will bring you to the page where you can control the comments made on your website. You can accept, delete, or move comments to spam.`<br>
+>  **Comments:** : This will bring you to the page where you can control the comments made on your website. You can accept, delete, or move comments to spam.`<br> <img src="https://github.com/egonrenard/IT-landscape/blob/1c47e8e91a5b1073d9cd8db43919c6fd54e51c5e/menubalk_wordpress.png"><br>
 
-<img src="https://github.com/egonrenard/IT-landscape/blob/1c47e8e91a5b1073d9cd8db43919c6fd54e51c5e/menubalk_wordpress.png">
 >  **New** :  This is the last navigation topic.
 > > **Post** : Allows you to create a new post. You'll have to give it a title and so on.<br>
 > > **Media** : Here, you will be able to upload files to your website.<br>
