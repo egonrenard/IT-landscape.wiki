@@ -3,7 +3,7 @@ _**What is CMS & WordPress!!**_
 
 
 # This wike is created to provide information about WordPress.
-<img src="https://github.com/egonrenard/IT-landscape/blob/7840c553910fbb5870f2deb9b615aa8c3173baa7/wordpress.png">
+<img src="https://github.com/egonrenard/IT-landscape/blob/7840c553910fbb5870f2deb9b615aa8c3173baa7/wordpress.png" width=75% height=75%>
 
 
 * ## WordPress
