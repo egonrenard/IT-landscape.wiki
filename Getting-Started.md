@@ -7,7 +7,7 @@ _**Welcome to my Docker wiki!!**_
 
 
 * ##  Installation
-1. First you can visit https://www.docker.com/products/docker-desktop/
+1. First you can visit https://www.docker.com/products/docker-desktop/ <img src="https://github.com/egonrenard/IT-landscape/blob/main/dockerdesktop.png" width="400" height="230" align="right">
 1. Create an account if you don't have one.
 1. Download Docker Desktop for your operating system
 1. Follow the installation guide
@@ -21,7 +21,9 @@ _**Welcome to my Docker wiki!!**_
 
 * ## Getting started with Docker - tutorial
 If you are using docker for the first time, it is highly recommended to follow the tutorial.<br>
-1. Open Docker Desktop<img src="https://github.com/egonrenard/IT-landscape/blob/main/dockerdesktop.png" width="400" height="230" align="right"><br>If you open Docker Desktop you should see this screen.<br> At the left you have a navigation bar where you can go to container, images, volumes or builds.
+<img src="https://github.com/egonrenard/IT-landscape/blob/4a43794282422316652cdfcfd173f70ce9ccc5d9/menu_docker.png" align="left">
+1. Open Docker Desktop
+<br>If you open Docker Desktop you should see this screen.<br> At the left you have a navigation bar where you can go to container, images, volumes or builds.
 1. Type the following command in your terminal : `docker run -dp 80:80 docker/getting-started`
 1. Open your browser to : http://localhost/
 1. follow the various steps<br><br>
