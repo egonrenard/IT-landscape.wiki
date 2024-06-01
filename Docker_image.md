@@ -23,7 +23,8 @@ Important to know is that you need a dockerfile to create a docker image.
 1. _**Using a Container:**_ `docker run -d --<name of container> <name of image>`<br>if you don't have an image, this command will build the image aswell <br> <img src="https://github.com/egonrenard/IT-landscape/blob/0efbfd759695c1f5c81adae53ed01d45c0bab9f3/docker_run_container_image.png" width= 75% height=75%>
 1. _**Using Docker Pull:**_ when you pull an image, you don't realy create a new image, but you pull an image that is only on your device. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/0efbfd759695c1f5c81adae53ed01d45c0bab9f3/docker_pull_command.png" height=75% width =75%>
 
-after we can check with the command `docker images` if the image is created.
+after we can check with the command `docker images` if the image is created.<br>
+<img src="https://github.com/egonrenard/IT-landscape/blob/adc0ee0a4e9acf0f4559d9647378dc55292dbe7e/check_images.png">
 
 
 
