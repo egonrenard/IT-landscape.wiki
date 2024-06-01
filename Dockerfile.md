@@ -16,22 +16,21 @@ To use a Dockerfile on your computer you can either create one yourself, downloa
 
 * ## Some examples of a Dockerfile
 > using a text editor or code editor to open a dockerfile you will see something like this:
-> > FROM node:18-alpine <br>
-> > WORKDIR /app<br>
-> > COPY . .<br>
-> > RUN yarn install --production<br>
-> > CMD ["node", "src/index.js"]<br><br>
-> > EXPOSE 3000<br>
-> > FROM node:carbon<br>
-> > WORKDIR /app<br>
-> > COPY . /app<br>
-> > RUN npm install<br>
-> > CMD ["npm","start"]<br><br>
-> > FROM node:14-alpine3.16<br>
-> > WORKDIR /app<br>
-> > COPY . .<br>
-> > RUN npm install<br>
-> > CMD ["npm","start"]<br>
+> # Gebruik een officiële Node.js image als basis
+> FROM node:14-alpine
+
+> # Stel de werkdirectory in de container in
+> > WORKDIR /app
+
+> > # Kopieer package.json en package-lock.json (als deze bestaat)
+> > COPY package*.json ./
+
+> > # Installeer de dependencies
+> > RUN npm install
+
+> > # Stel de commando in om de applicatie te starten
+> > CMD ["npm", "start"]
+
 
 
 
