@@ -39,9 +39,9 @@ If you want to install docker-compose manually you need to do the command: <br> 
 After you can check with `docker compose version` if compose is installed correctly
 
 * ## Set up Docker Compose.
-1. First you need to **define** the diffrent services that your application needs in the docker-compose.yml file.
-1. **Check** if there are **no other copies** of the containers running. use `docker ps` to list the containers and use `docker rm -f <container id>` to remove them.
-1.  **Start up** the application with `docker compuse up` . U can use `-d` to run the application in the background.
+1. First you need to **define** the diffrent services that your application needs in the docker-compose.yml file. <br> Here is an example of a docker-compose.yml file. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/6b4e874de18a3370091ba2a576a6837c82af1c96/docker_compose_yml.png"><br>
+1. **Check** if there are **no other copies** of the containers running. use `docker ps` to list the containers and use `docker rm -f <container id>` to remove them. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/6b4e874de18a3370091ba2a576a6837c82af1c96/docker_ps.png"> <br>
+1.  **Start up** the application with `docker compuse up` . U can use `-d` to run the application in the background.<br> <img src="https://github.com/egonrenard/IT-landscape/blob/6b4e874de18a3370091ba2a576a6837c82af1c96/docker_compose_up.png"> <br>
 1. Look at the **logs** using `docker compose logs -f`. 
 1. Now you should be able to open your app in the browser on the **localhost:portnumber**
 
