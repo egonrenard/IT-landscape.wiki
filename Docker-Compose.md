@@ -34,7 +34,7 @@ This is a very basic example of a YAML file:
 
 * ## Install Docker Compose
 _If you have already installed Docker Desktop for windows or Docker toolbox then** you don't need to** do a separate installation for docker compose._<br>
-<br> You can check if you have docker-compose with the command:  `docker-compose --version` <br> <img src="https://github.com/egonrenard/IT-landscape/blob/a5ec1d05319836d322624e7224412bc61f34b540/docker_compose_version.png"> br>
+<br> You can check if you have docker-compose with the command:  `docker-compose --version` <br> <img src="https://github.com/egonrenard/IT-landscape/blob/a5ec1d05319836d322624e7224412bc61f34b540/docker_compose_version.png"> <br>
 If you want to install docker-compose manually you need to do the command: <br> `Start-BitsTransfer -Source "https://github.com/docker/compose/releases/download/v2.17.2/docker-compose-Windows-x86_64.exe" -Destination $Env:ProgramFiles\Docker\docker-compose.exe` <br> <img src="https://github.com/egonrenard/IT-landscape/blob/a5ec1d05319836d322624e7224412bc61f34b540/intstall_dockercompose.png"> <br>
 After you can check with `docker compose version` if compose is installed correctly
 
