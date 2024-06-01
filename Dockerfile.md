@@ -19,7 +19,7 @@ To use a Dockerfile on your computer you can either create one yourself, downloa
 > # Gebruik een officiële Node.js image als basis
 > FROM node:14-alpine
 
-> #Stel de werkdirectory in de container in
+> > #Stel de werkdirectory in de container in
 > > WORKDIR /app
 
 > > #Kopieer package.json en package-lock.json (als deze bestaat)
