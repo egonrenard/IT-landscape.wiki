@@ -8,11 +8,14 @@ You need a database to run the WordPress image there for we also will pull a mys
 * ## Getting Started
 Make sure you have **installed Docker Desktop** and that the application is running. I'll be using the terminal of **visual studio code**.<br> Visual Studio Code is free software that combines the simplicity of a source code editor with powerful developer tooling. If you want to use it, you can download it [here](https://code.visualstudio.com/)
 
-1. Open your terminal and use `docker pull wordpress` to pull the WordPress image.
+1. Open your terminal and use `docker pull wordpress` to pull the WordPress image.<br> <img src="https://github.com/egonrenard/IT-landscape/blob/e097c6d7ab49cf87129fe1785578cb215a5dc9dd/docker_pull_command.png">
 
-1. or WordPress, we need a database, so we are going to pull a MySQL image with `docker pull phpmyadmin` . mMySQL is an open-source SQL database management system, developed, distributed, and supported by Oracle Corporation. 
+1. For WordPress, we need a database, so we are going to pull a MySQL image with `docker pull phpmyadmin` . mMySQL is an open-source SQL database management system, developed, distributed, and supported by Oracle Corporation. <br>
+<img src="https://github.com/egonrenard/IT-landscape/blob/e097c6d7ab49cf87129fe1785578cb215a5dc9dd/docker_pull_command.png">
 
-1. Then we will pull phpMyAdmin with `docker pull mysql` . phpMyAdmin is a free software tool written in PHP, intended to handle the administration of MySQL over the web.
+1. Then we will pull phpMyAdmin with `docker pull mysql` . phpMyAdmin is a free software tool written in PHP, intended to handle the administration of MySQL over the web.<br>
+<img src="https://github.com/egonrenard/IT-landscape/blob/e097c6d7ab49cf87129fe1785578cb215a5dc9dd/docker_pull_command.png">
+
 1.Once we have pulled all the images, we will create a directory where we will host our Dockerfile. Navigate with your terminal to the folder where you want to save the directory and use the command `mkdir name-of-directory`
 
 1. Next, create a docker-compose.yaml file. IIt specifies what images are required, what ports they need to expose, whether they have access to the host filesystem, what commands should be run when they start up, and so on. Use the command`New-Item docker-compose.yaml`. <br>
