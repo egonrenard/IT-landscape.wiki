@@ -20,8 +20,8 @@ _**Welcome to my Docker wiki!!**_
 > > 1. Go to **Control Panel > Program > Program and Features**.  Then click on **Turn Windows features on or off** . Then select **Hyper-v** and click **ok**
 > > 1. If you don't have this option you need to restart your computer and **open the bios**. Then go to **cpu** and activate the **option virtualization enable**
 
-* ## Getting started with Docker - tutorial <img src="https://github.com/egonrenard/IT-landscape/blob/4a43794282422316652cdfcfd173f70ce9ccc5d9/menu_docker.png" height="200" align="right">
-1. If you are using docker for the first time, it is highly recommended to follow the tutorial.<br>
+* ## Getting started with Docker - tutorial 
+1. If you are using docker for the first time, it is highly recommended to follow the tutorial. <img src="https://github.com/egonrenard/IT-landscape/blob/4a43794282422316652cdfcfd173f70ce9ccc5d9/menu_docker.png" height="200" align="right"><br> 
 1. Open Docker Desktop<br>If you open Docker Desktop you should see this screen.<br> At the left you have a navigation bar where you can go to container, images, volumes or builds.
 1. Type the following command in your terminal : `docker run -dp 80:80 docker/getting-started`
 1. Open your browser to : http://localhost/
