@@ -23,7 +23,7 @@ WordPress uses five main coding languages:
 
 
 * ## Popular Editors
-1. **Classic Editor:** This is an official plugin maintained by the WordPress team that restores the previous WordPress editor and the Edit Post Screen. It allows the use of plugins that extend that screen, add old-style meta boxes, or otherwise depend on the previous editor. 
+1. **Classic Editor:** This is an official plugin maintained by the WordPress team that restores the previous WordPress editor and the Edit Post Screen. It allows the use of plugins that extend that screen, add old-style meta boxes, or otherwise depend on the previous editor. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/fe5c45b9ed648b7fe00c910811febc08fdca8ccf/wordpress_beaverbuilder.jpg"><br>
 
 1. **Gutenberg Editor:** This editor is designed to make creating content on WordPress a more intuitive and flexible experience. It provides users with the ability to create visually stunning pages and posts using a block-based system, allowing users to add and arrange content easily, similar to a page builder.
 
