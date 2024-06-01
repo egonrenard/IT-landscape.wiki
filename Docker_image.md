@@ -18,7 +18,8 @@ Docker Containers provide a way to get a grip on software. You can use Docker to
 
 * ## Create a Docker Image
 You can create a Docker Image using a Dockerfile or you can create an image from a container.<br>
-1. _**Using a Dockerfile:**_  We create a dockerimage with the command `build . -t <image name> ` <br>
+Important to know is that you need a dockerfile to create a docker image. 
+1. _**Using a Dockerfile:**_  We create a dockerimage with the command `docker build . -t <image name> ` <br>
 1. _**Using a Container:**_ `docker run -d --<name of container> <name of image>`
 1. _**Using Docker Pull:**_ when you pull an image, you don't realy create a new image, but you pull an image that is only on your device.
 
