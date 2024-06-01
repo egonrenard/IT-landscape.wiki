@@ -2,7 +2,7 @@
 
 ### **Here you find all the information about CMS & WordPress:**
 
-## [Introductions CMS](Introduction_cms)
+## [Introduction CMS](Introduction_cms)
 This page is created to provide information about  CMS and WordPress.
 
 ## [CMS & WordPress](My_CMS)
