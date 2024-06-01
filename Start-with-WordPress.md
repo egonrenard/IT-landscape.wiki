@@ -42,4 +42,4 @@ You should see three containers. One container is running the MySQL image, anoth
 > > **Page** : Creates a new webpage. You can choose from a pattern.
 > > **user** : will create a new user that can log in to your website. you can give roles to this user.<br> If you create this WordPress website for someone, you can create a user for him with the specific admin rules that you want to give to him.
 
-* Go to my WordPress Guide <**_[My WordPress Page](My-WordPress-Page)_**>
+### Go to my WordPress Guide <**_[My WordPress Page](My-WordPress-Page)_**>
