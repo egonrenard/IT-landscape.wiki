@@ -15,21 +15,17 @@ To use a Dockerfile on your computer you can either create one yourself, downloa
 1. _**Download:**_ For cloning a Dockerfile or repository you need to have [git](https://gitforwindows.org/)  installed!  After you need to open your terminal and go to the folder where you want to clone the repository to and use `git clone <repository url>`. <Br>
 
 * ## Some examples of a Dockerfile
-> using a text editor or code editor to open a dockerfile you will see something like this:
-> > #Gebruik een officiële Node.js image als basis
-> > FROM node:14-alpine
-
-> > #Stel de werkdirectory in de container in
-> > WORKDIR /app
-
-> > #Kopieer package.json en package-lock.json (als deze bestaat)
-> > COPY package*.json ./
-
-> > #Installeer de dependencies
-> > RUN npm install
-
-> > #Stel de commando in om de applicatie te starten
-> > CMD ["npm", "start"]
+> using a text editor or code editor to open a dockerfile you will see something like this:<Br>
+> > #Gebruik een officiële Node.js image als basis<Br>
+> > FROM node:14-alpine<Br><Br>
+> > #Stel de werkdirectory in de container in<Br>
+> > WORKDIR /app<Br><Br>
+> > #Kopieer package.json en package-lock.json (als deze bestaat)<Br>
+> > COPY package*.json ./<Br><Br>
+> > #Installeer de dependencies<Br>
+> > RUN npm install<Br><Br>
+> > #Stel de commando in om de applicatie te starten<Br>
+> > CMD ["npm", "start"]<Br>
 
 
 
