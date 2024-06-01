@@ -20,4 +20,4 @@ CMS stands for Content Management System, which is a system for managing the con
 * **Shoper** = It enables easy creation, configuration, and management of e-commerce. The application is constantly updated and developed with new functionalities.
 * **Magento** : popular store script distinguished by a comprehensive platform. It is ideal for managing a store with a large number of products. A large community supports them.
 
-## Next page <**[CMS & WordPress](My_CMS)**>
+### Next page <**[CMS & WordPress](My_CMS)**>
