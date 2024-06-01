@@ -22,9 +22,9 @@ MongoDB was built for people building internet and business applications who nee
 
 Some examples of companies that are using MongoDb are: 
 * **[Ebay](https://www.ebay.be/)** <img src="https://github.com/egonrenard/IT-landscape/blob/12f024467ed3792aef1ed7a46dcc5d7756ccd1b6/ebay_icon.png" width="50" height="50" align=left>: eBay is a well-known multinational e-commerce platform that enables individuals and businesses to buy and sell various goods and services online
-* **[Toyota](https://nl.toyota.be/)** <img src="https://github.com/egonrenard/IT-landscape/blob/12f024467ed3792aef1ed7a46dcc5d7756ccd1b6/toyota_icon.png" width="50" height="50">: It is one of the largest automobile manufacturers in the world 
+* **[Toyota](https://nl.toyota.be/)** <img src="https://github.com/egonrenard/IT-landscape/blob/12f024467ed3792aef1ed7a46dcc5d7756ccd1b6/toyota_icon.png" width="40" height="40" align=left>: It is one of the largest automobile manufacturers in the world 
 * **[Cisco](https://www.cisco.com/c/nl_be/index.html)** <img src="https://github.com/egonrenard/IT-landscape/blob/12f024467ed3792aef1ed7a46dcc5d7756ccd1b6/cisco_icon.png" width="30" height="30">: It's primarily known for its networking hardware, software, and telecommunications equipment.
-* **[FEMA](https://www.fema.gov/)** <img src="https://github.com/egonrenard/IT-landscape/blob/12f024467ed3792aef1ed7a46dcc5d7756ccd1b6/fema_icon.png" width="50" height="50">: It is an agency of the United States Department of Homeland Security (DHS), established to coordinate the federal government's response to natural and man-made disasters that overwhelm the resources of local and state authorities.
+* **[FEMA](https://www.fema.gov/)** <img src="https://github.com/egonrenard/IT-landscape/blob/12f024467ed3792aef1ed7a46dcc5d7756ccd1b6/fema_icon.png" width="40" height="40" align=left>: It is an agency of the United States Department of Homeland Security (DHS), established to coordinate the federal government's response to natural and man-made disasters that overwhelm the resources of local and state authorities.
 * **[FACEIT](https://www.faceit.com/)** <img src="https://github.com/egonrenard/IT-landscape/blob/12f024467ed3792aef1ed7a46dcc5d7756ccd1b6/faceit_icon.jpg" width="50" height="50">: FACEIT is a popular online platform and community for competitive gaming. 
 
 
