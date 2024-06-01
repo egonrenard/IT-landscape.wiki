@@ -7,7 +7,8 @@ _**Welcome to my Docker Introduction**_
 ##  What is CMS
 CMS stands for **C**ontent **M**anagement **S**ystem, which is a system for managing the content of your website. It ensures that people who have no programming knowledge can still build and manage a website. Therefore, you don't need technical knowledge to build a website with a CMS.
 
-The history of the CMS traces back to the first website in history, by Tim Berners-Lee in 1990, which was modeled on an internet-based hypertext system HTML, which represented just text and links. Tim Berners-Lee, the inventor of the world wide web, used the term Web 1.0 to denote the earliest version of the internet. He also proposed an internet-based hypertext system HTML in 1989 and wrote the browser and server-side software in 1990.
+The history of the CMS traces back to the first website in history, by Tim Berners-Lee in 1990, which was modeled on an internet-based hypertext system HTML, which represented just text and links. Tim Berners-Lee, the inventor of the world wide web, used the term Web 1.0 to denote the earliest version of the internet. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/7840c553910fbb5870f2deb9b615aa8c3173baa7/history_cms.webp"> <br>
+He also proposed an internet-based hypertext system HTML in 1989 and wrote the browser and server-side software in 1990.
 The humble beginnings of the world wide web lay in static sites that served content without the need for a back-end database. They consumed very little computing resources, so they loaded quickly—because there were no database queries, no templates to render, and no client-server requests to process. 
 
 Today about one-third of websites are built using these first-generation content management systems. These traditional CMS include the back-end user interface, plugins, front-end templates, CSS, a web server and a database.
