@@ -20,11 +20,11 @@ Because of it flexibility, scalability and ease tu use it gained alot of popular
 MongoDB was built for people building internet and business applications who need to evolve quickly. Companies and development teams of all sizes are using MongoDb for a wide variety of reasons. MongoDb helps for faster developing software applications that handle data of all sorts. 
 
 Some examples of companies that are using MongoDb are: 
-* [Ebay : 
-* Toyota : 
-* Cisco : 
-* FEMA : 
-* SEO : 
+* **[Ebay]()** : 
+* **[Toyota]()** : 
+* **[Cisco]()** : 
+* **[FEMA]()** : 
+* **[SEO]()** : 
 
 
 
