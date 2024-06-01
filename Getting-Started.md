@@ -21,7 +21,7 @@ _**Welcome to my Docker wiki!!**_
 > > 1. If you don't have this option you need to restart your computer and **open the bios**. Then go to **cpu** and activate the **option virtualization enable**
 
 * ## Getting started with Docker - tutorial
-<img src="https://github.com/egonrenard/IT-landscape/blob/4a43794282422316652cdfcfd173f70ce9ccc5d9/menu_docker.png" align="left" height="150">
+<img src="https://github.com/egonrenard/IT-landscape/blob/4a43794282422316652cdfcfd173f70ce9ccc5d9/menu_docker.png" align="left" height="200">
 <br><br>
 If you are using docker for the first time, it is highly recommended to follow the tutorial.<br>
 1. Open Docker Desktop
