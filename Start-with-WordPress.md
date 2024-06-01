@@ -21,7 +21,7 @@ https://github.com/egonrenard/IT-landscape/blob/155c11979f855b2aeb8bcefbdc1116b6
 You should see three containers. One container is running the MySQL image, another container is running the phpMyAdmin image, and the last container is running the WordPress image.<br> <img src="https://github.com/egonrenard/IT-landscape/blob/7a316173df23cd62b01d997296edc6a50ce1b5cd/wordpress_docker_compose_up.png"><img src="https://github.com/egonrenard/IT-landscape/blob/5966d05a746b0bfb09d3270f3a2590bea4bf1554/wordpress_container_running.png"><img src="https://github.com/egonrenard/IT-landscape/blob/5966d05a746b0bfb09d3270f3a2590bea4bf1554/wordpress_containerrunning_unfold.png">
 1. Now you can open your browser and go to http://localhost:8000/ .You should see the WordPress logo and you can choose in which language you want to proceed. his will bring up a login screen for phpMyAdmin. Use _**login: wordpress**_ and _**password: wordpress**_ to log in. Here you can set up connections to your database. I'm not very familiar with phpMyAdmin, so I won't explain this part in detail, but this way you know you can change administration options at http://localhost:8080/ <br> <img src="https://github.com/egonrenard/IT-landscape/blob/7a316173df23cd62b01d997296edc6a50ce1b5cd/wordpress_language.png" width="200px" height="400px">
 1. Choose a language and continue. If it is the first time you are logging into this container, you need to give a title, set the username to admin, and the password will be automatically generated (do not change it). Fill in your email and click **Install WordPress** .<br><img src="https://github.com/egonrenard/IT-landscape/blob/7a316173df23cd62b01d997296edc6a50ce1b5cd/wordpress_create_firstsite.png" width=50% height=50% ><br> <img src="https://github.com/egonrenard/IT-landscape/blob/7a316173df23cd62b01d997296edc6a50ce1b5cd/wordpress_create.png" width=50% height=50%><br><img src="https://github.com/egonrenard/IT-landscape/blob/7a316173df23cd62b01d997296edc6a50ce1b5cd/wordpress_login.png" width="200px" height="400px" >
-1. Now you are logged into your website. At the top, you have a navigation bar with:
+1. Now you are logged into your website. At the top, you have a navigation bar with: <br> <img src="https://github.com/egonrenard/IT-landscape/blob/1c47e8e91a5b1073d9cd8db43919c6fd54e51c5e/wordpress_welcome.png"><br>
 > **Your site name** : if you hover over it, you can choose Dashboard, Plugins, or Themes. <br>
 > > The **dashbord page** : The start page where you can control your WordPress site, like an admin page. <br>
 > > The **Plugins page** : The page where you can manage all the installed plugins. You can add plugins to your WordPress site if you want.<bR>
@@ -31,7 +31,7 @@ You should see three containers. One container is running the MySQL image, anoth
 
 >  **Comments:** : This will bring you to the page where you can control the comments made on your website. You can accept, delete, or move comments to spam.`<br>
 
-
+<img src="https://github.com/egonrenard/IT-landscape/blob/1c47e8e91a5b1073d9cd8db43919c6fd54e51c5e/menubalk_wordpress.png">
 >  **New** :  This is the last navigation topic.
 > > **Post** : Allows you to create a new post. You'll have to give it a title and so on.<br>
 > > **Media** : Here, you will be able to upload files to your website.<br>
