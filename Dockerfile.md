@@ -16,8 +16,8 @@ To use a Dockerfile on your computer you can either create one yourself, downloa
 
 * ## Some examples of a Dockerfile
 > using a text editor or code editor to open a dockerfile you will see something like this:
-> # Gebruik een officiële Node.js image als basis
-> FROM node:14-alpine
+> > #Gebruik een officiële Node.js image als basis
+> > FROM node:14-alpine
 
 > > #Stel de werkdirectory in de container in
 > > WORKDIR /app
