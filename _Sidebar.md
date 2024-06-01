@@ -16,8 +16,8 @@
 > > **_[My WordPress Page](My-WordPress-Page)_**<br>
 
 >  [MongoDB](https://github.com/egonrenard/IT-landscape/wiki/MongoDB)<br>
-> > **_[Introduction MongoDB](MongoDb_introduction)_**<br>
-> > **_[How to start](Mongodb_start)_**<br>
+> > **_[Introduction](MongoDb_introduction)_**<br>
+> > **_[Start with MongoDb](Mongodb_start)_**<br>
 
 > [CI CD](https://github.com/egonrenard/IT-landscape/wiki/CI_CD)<br>
 
