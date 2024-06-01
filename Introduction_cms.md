@@ -13,11 +13,10 @@ CMS stands for **C**ontent **M**anagement **S**ystem, which is a system for mana
 * **PrestaShop** : is one of the most popular CMS systems for companies to manage their online stores (e-commerce business). The application has an extensive panel and a large number of valuable features.
 
 ## The most popular CMS tools:
+* **Drupal** : This allows you to make various modifications and efficiently manage the site through an extensive administration panel. 
 * **WordPress** : it is intuitive and easy to use. A vast number of free themes and plugins are available.
 * **Joomla** : works great as a content management system for a website. Again, the software provides access to the source code and many add-ons.
-* **Drupal** : This allows you to make various modifications and efficiently manage the site through an extensive administration panel.
-* **Blogger** : This is software for blog websites (free). Ideal for beginner bloggers.
-* **Shoper** = It enables easy creation, configuration, and management of e-commerce. The application is constantly updated and developed with new functionalities.
 * **Magento** : popular store script distinguished by a comprehensive platform. It is ideal for managing a store with a large number of products. A large community supports them.
+* **Blogger** : This is software for blog websites (free). Ideal for beginner bloggers.
 
 ### Next page <**[CMS & WordPress](My_CMS)**>
