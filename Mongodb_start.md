@@ -2,4 +2,11 @@
 
 * ##  Introduction
 The way i will create a MongoDb server is by using Docker-Compose. So you need docker desktop or the docker-compose plugin. You can find more information about this [here](https://github.com/egonrenard/IT-landscape/wiki/Docker-Compose) .<br>
- is by pulling the WordPress image with Docker to create a WordPress website locally. If you want to follow my steps, you first need to install Docker. If you don't know anything about Docker or don't have it installed, I recommend you go to this [link](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started) and follow the steps. 
+
+* ##  Step-by-step MongoDb
+1. If you want to run a mongoDb server in a container, we will have to create a compose file. This should sound familier. <br>
+But before we start with this, lets search for the official mongodb container image. You can do this with `docker search mongodb` <img src="">
+1. Create a MongoDb folder. In this folder you need to create a docker-compose.yml & an other folder with the name database.<br> you can create a yml file with the command `New-Item docker-compose.yml` and a new folder with the command `mkdir database`
+1. Inside the docker-compose file you can put in [these](https://github.com/egonrenard/IT-landscape/blob/a37b623b6e025d9f05b17684b96ce2f11a5f79ae/docker-compose.yml) commands
+
+* ##  You can also use MongoDb Atlas
