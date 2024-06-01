@@ -5,7 +5,7 @@ _**Welcome to my Docker Introduction**_
 <img src="https://github.com/egonrenard/IT-landscape/blob/ec6c9b7ede25c126f0c580625947989c606d4c86/whatiscms.webp">
 
 ##  What is CMS
-CMS stands for Content Management System, which is a system for managing the content of your website. It ensures that people who have no programming knowledge can still build and manage a website. Therefore, you don't need technical knowledge to build a website with a CMS.
+CMS stands for **C**ontent **M**anagement **S**ystem, which is a system for managing the content of your website. It ensures that people who have no programming knowledge can still build and manage a website. Therefore, you don't need technical knowledge to build a website with a CMS.
 
 ##  Diffrent types of CMS
 * **Open Source** : a system with access to files and source code so that you can manage content, change the templates, and generally customize the page to your needs.
