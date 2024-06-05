@@ -2,7 +2,7 @@
 
 ### **Here you find all the information about CI/CD:**
 
-## [Introduction CI/CD](CI_CD)
+## [Introduction CI/CD](intro_cicd)
 This is a short intruduction about CI/CD
 
 ## [How to start](CICD_start)
