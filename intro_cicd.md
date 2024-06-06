@@ -9,7 +9,7 @@ CI/CD, short for **C**ontinuous **I**ntegration and **C**ontinuous **D**eployeme
 
 This is often seen as a solution for large development teams that want to avoid all integration problems. Such inegration problems arises when developers and system administrators workd independently on the development of an application without coordinated processes.  
 
-In short, with CI/CD, developers can automate the process of building, testing, and deploying code changes, reduce the risk of human errors, and enable faster iterations.
+In short, with CI/CD, developers can **automate the process** of building, testing, and deploying code changes, reduce the risk of human errors, and enable faster iterations.
 
 
 * ## The history of CI/CD?
