@@ -1,4 +1,4 @@
-**This is my main wiki for CI/CD**
+**Welcome to CI/CD pipeline**
 
 ### **Here you find all the information about CI/CD:**
 
