@@ -25,6 +25,16 @@ Most major cloud providers offer native CI/CD tools of their own. They support d
 
 
 ## Why do we use CI/CD?
+With CI/CD, companys can continuously roll out new features and updates while simultaneously monitoring and optimizing the performance of their platform or software. For example, E-commerce companies can use it to improve their online shopping experience. They can quickly add new features and enhancements to their website and fix any bugs immediately. 
+
+Here are some benifits of CI/CD:
+
+1. **Better sofware quality**: The automaed tests and monitoring ensure higher software quality and a better user experience.
+1. **Faster development cycles**: By regular integration and automatic deployement, teams can deliver new features and updates to users more quickly.
+1. **Fewer errors and bugs**: Automated tests reducte the likelihood of errors and help quickly identify issues.
+1. **Provides automatic roll-back**: In case of issues, CI/CD systems can automatically revert to the last stable version, minimizing downtime.
+1. **Recuded costs**: Automation reduces manual labor and the costs associated with fixing bugs
+1. **Scalability**: CI/CD processes can easyli scale to accomodate larger teams and more complex projects.
 
 
 
