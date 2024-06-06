@@ -1,7 +1,7 @@
 _**Welcome to my wiki of Docker Images & Containers**_
 
 # **This page provides more information about<br> Docker Images & Containers!!**
-<img src="https://github.com/egonrenard/IT-landscape/blob/main/docker-file-uitleg.png" width="700" height="300">
+<img src="https://github.com/egonrenard/IT-landscape/blob/9862736ed745bcb6b016a523fd62b51a7d981a89/fotos/docker-file-uitleg.png" width="700" height="300">
 
 ## What is a Docker Image?
 A Docker image is a file that is used to execute code in a Docker container. It serves as a set of instructions to build a Docker Container.<br>
