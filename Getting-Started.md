@@ -8,17 +8,17 @@ _**Welcome to my Docker wiki!!**_
 
 ##  Installation
 <img src="https://github.com/egonrenard/IT-landscape/blob/9862736ed745bcb6b016a523fd62b51a7d981a89/fotos/dockerdesktop.png" width="400" height="230" align="right"><br>
-1. First you can visit https://www.docker.com/products/docker-desktop/ 
+1. Visit [Docker Desktop](https://www.docker.com/products/docker-desktop/) 
 1. Create an account if you don't have one.
-1. Download Docker Desktop for your operating system
-1. Follow the installation guide
-1. Start Docker desktop.
+1. Download Docker Desktop for your operating system.
+1. Follow the installation guide.
+1. Start Docker Desktop.
 
 **If you are using windows home 10 you might encounter an error:**
 >   _**_docker desktop is unable to detect a hypervisor. Hardware assisted virtualization and data execution protection must be enabled in the bios._**_
 > >  There are 2 options to resolve this problem:
 > > 1. Go to **Control Panel > Program > Program and Features**.  Then click on **Turn Windows features on or off** . Then select **Hyper-v** and click **ok**
-> > 1. If you don't have this option you need to restart your computer and **open the bios**. Then go to **cpu** and activate the **option virtualization enable**
+> > 1. If you don't have this option, restart your computer, enter the BIOS, navigate to CPU, and enable the virtualization option.
 
 ## Getting started with Docker - tutorial 
 1. If you are using docker for the first time, it is highly recommended to follow the tutorial. <img src="https://github.com/egonrenard/IT-landscape/blob/4a43794282422316652cdfcfd173f70ce9ccc5d9/menu_docker.png" height="200" align="right"><br> 
