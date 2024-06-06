@@ -5,7 +5,9 @@ _**Welcome to my wiki of Dockerfile!!**_
 
 ## What is a Dockerfile?
 <img src="https://github.com/egonrenard/IT-landscape/blob/9862736ed745bcb6b016a523fd62b51a7d981a89/fotos/docker-file-uitleg.png" width="400" height="200" align="left">
-A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image. It essentially provides instructions to build an image.<br> One of the advantages of using a Dockerfile is that automatic builds ensure you have the latest version available, which is beneficial for security as it avoids installing vulnerable software.<br><br>
+A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image. It essentially provides instructions to build an image.
+
+One of the advantages of using a Dockerfile is that automatic builds ensure you have the latest version available, which is beneficial for security as it avoids installing vulnerable software.<br><br>
 
 ## How to use the Dockerfile?
 <img src="https://github.com/egonrenard/IT-landscape/blob/9862736ed745bcb6b016a523fd62b51a7d981a89/fotos/dockerfile.png" width="300" height="200" align="right"><Br>
