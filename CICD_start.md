@@ -27,20 +27,7 @@ Now you are ready to create a Docker Image of this application.
 1. In Visual studio code you'll see in the explorer the folder getting-started-app. Unfold this folder.
 1. You'll see files with the name Read.ME , package.json and .dockerignore. 
 1. Right click on the folder getting-started-app and click new file
-1. Give this file the name Dockerfile and put these commands in it <br>
-> # syntax=docker/dockerfile:1
-
-> FROM node:18-alpine
-
-> WORKDIR /app
-
-> COPY . .
-
-> RUN yarn install --production
-
-> CMD ["node", "src/index.js"]
-
-> EXPOSE 3000
+1. Give this file the name Dockerfile and put [these commands](https://github.com/egonrenard/IT-landscape/blob/67c2624d06b079f44967ecd625032fcf4ff0c57c/getting-started-app/Dockerfile) in it <br>
 
 
 
