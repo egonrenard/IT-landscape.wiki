@@ -13,6 +13,18 @@ In short, with CI/CD, developers can **automate the process** of building, testi
 
 
 * ## The history of CI/CD?
+Continuous Integration came first. It's the practice of regularly merging all developers working codebases with the main branch, potentially multiple times per day and is was proposed by Grady Booch in 1991.
+
+End 1990's developers were recognizing that they needed to release more frequently, they didn't really had the tools to make that easier. Software was still largely being tested and delivered by hand. In 2001 the release of CruiseControl, the first open source tool to make continuous delivery easier, made it possible for developers to release more often.
+
+How ever CI/CD didn't become mainstream until early 2010's. IN 2011 Jenkins was released and quickly overtook CruiseControl and remains in wide use today. The succes of jenkins led to the release of many other similar tools like Team City and Bamboo.
+
+Most major cloud providers offer native CI/CD tools of their own. They support dozens of languages and build environments, know how to deal with cloud native technologies like Docker and Kubernetes and integrate directly with other services to handle deplooyment or analytics.
+
+
+<br> Since then need to set up and maintain servers to have continuous integration changed because of code repositories such as GitHub and AzureDevops. 
+
+
 
 
 * ## Why do we use CI/CD?
