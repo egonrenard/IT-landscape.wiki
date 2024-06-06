@@ -44,3 +44,7 @@ If your container is running you should see this in docker desktop <br> You can 
 ### More information about Docker Compose
 you can find more information about <_[Docker Compose](https://github.com/egonrenard/IT-landscape/wiki/Docker-Compose)_> here
 
+### source citation:
+* https://www.techtarget.com/searchitoperations/definition/Docker-image
+* https://aws.amazon.com/compare/the-difference-between-docker-images-and-containers/
+
