@@ -1,4 +1,4 @@
-**This is my main wiki for MongoDB**
+**Welcome to MongoDB**
 
 ### **Here you find all the information about MongoDB:**
 
