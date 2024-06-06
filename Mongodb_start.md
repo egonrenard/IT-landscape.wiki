@@ -18,8 +18,7 @@ But before we start with this, lets search for the official mongodb container im
 Try also the commands` use mynewdatabase` and `db.mycollection.insertOne("test")` .<br> This will also create a newdatabase if mynewdatabase doesn't excist and this will insert some text in the collection. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/b049441b88f53e546ba7c177313f22868d976790/nieuwe_database_mongodb.png"> <br> <img src="https://github.com/egonrenard/IT-landscape/blob/b049441b88f53e546ba7c177313f22868d976790/insert_mongodb.png">
 
 ## Commands Mongosh
-This the command-line interface that we used to communicate with our mongoDb database. Mongosh allows us to connect to de mongodb server, <br>
-it allows us to execute commands and performs administrative task. <br>
+This the command-line interface that we used to communicate with our mongoDb database. Mongosh allows us to connect to de mongodb server, it allows us to execute commands and performs administrative task. <br>
 You can find more information about Mongosh [here](https://www.mongodb.com/docs/mongodb-shell/reference/editor-mode/)
 
 **here are some usefull commands:**
