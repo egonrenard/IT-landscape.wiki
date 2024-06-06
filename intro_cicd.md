@@ -25,7 +25,7 @@ Most major cloud providers offer native CI/CD tools of their own. They support d
 
 
 ## Why do we use CI/CD?
-With CI/CD, companys can continuously roll out new features and updates while simultaneously monitoring and optimizing the performance of their platform or software. For example, E-commerce companies can use it to improve their online shopping experience. They can quickly add new features and enhancements to their website and fix any bugs immediately. 
+With CI/CD, companys can continuously roll out new features and updates while simultaneously monitoring and optimizing the performance of their platform or software. CI/CD pipelines have a streamlined and automated approach to the development, deployment and maintenance of data solutions. By accelerating development cycles, reducting risks and fostering continuous improvement, these pipelines help organizations leverage their data platform to their fullest potential.
 
 Here are some benifits of CI/CD:
 
