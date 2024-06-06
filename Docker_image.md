@@ -13,7 +13,7 @@ Essentially, an image is an executable package that contains everything needed t
 ## What is a Docker Container?
 Containers are an abstraction that packages code and dependencies together. Multiple containers can run on the same machine and share the OS kernel with other containers, each running as isolated processes in user space.
 
-Docker Containers provide a way to get a grip on software. You can use Docker to wrap up an application in such a way that its deployment and runtime to expose it on a network, how to manage its use of storage and memory and in a way that is consistent across all “containerized” apps. You can run your Docker container on a Linux or Windows host as long as it has the Docker runtime installed.
+Docker Containers provide a way to manage software deployment and runtime consistently across all "containerized" apps. You can run Docker containers on Linux or Windows hosts as long as they have the Docker runtime installed.
 
 
 
