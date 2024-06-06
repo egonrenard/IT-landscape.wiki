@@ -29,8 +29,3 @@ I don't recommandate starting a WordPress website from scratch. Especially if yo
 All the diffrent functionalitis might be intimitating for the first time and it also takes the functionality of WordPress away.
 WordPress is easy to use and has many features. Wordpress is such a versatile, super-friendly cms that can be used by anybody.
 
-
-### source citation:
-* https://appmaster.io/nl/blog/wat-is-mongodb
-* https://academy.level27.eu/knowledge-base/mongodb/
-* https://kinsta.com/nl/blog/mongodb-database-aanmaken/
