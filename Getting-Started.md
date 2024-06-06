@@ -7,7 +7,7 @@ _**Welcome to my Docker wiki!!**_
 
 
 ##  Installation
-<img src="https://github.com/egonrenard/IT-landscape/blob/main/dockerdesktop.png" width="400" height="230" align="right"><br>
+<img src="https://github.com/egonrenard/IT-landscape/blob/9862736ed745bcb6b016a523fd62b51a7d981a89/fotos/dockerdesktop.png" width="400" height="230" align="right"><br>
 1. First you can visit https://www.docker.com/products/docker-desktop/ 
 1. Create an account if you don't have one.
 1. Download Docker Desktop for your operating system
