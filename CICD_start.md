@@ -36,7 +36,7 @@ Now you are **ready to create** a Docker Image of this application.
 1. Navigate to the getting-started-app
 1. Use the command `docker build -t getting-started .`
 
-How we have the application in a container. If you want you can run the container with `docker run -dp 127.0.0.1:3000:3000 getting-started`
+Now we have the application in a container. If you want you can run the container with `docker run -dp 127.0.0.1:3000:3000 getting-started`
 
 
 
