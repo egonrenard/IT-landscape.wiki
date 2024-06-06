@@ -1,4 +1,4 @@
-**This is my main wiki for CMS**
+**Welcome to the world of CMS**
 
 ### **Here you find all the information about CMS & WordPress:**
 
