@@ -28,6 +28,7 @@ Now you are ready to create a Docker Image of this application.
 1. You'll see files with the name Read.ME , package.json and .dockerignore. 
 1. Right click on the folder getting-started-app and click _**new file**_
 1. Give this file the name _**Dockerfile**_ and put [these commands](https://github.com/egonrenard/IT-landscape/blob/67c2624d06b079f44967ecd625032fcf4ff0c57c/getting-started-app/Dockerfile) in it <br>
+**Save the file** and now we are ready to build the Docker Image
 
 ### Now we can build the Docker Image
 1. Open your system terminal, for me i'm using PowerShell
