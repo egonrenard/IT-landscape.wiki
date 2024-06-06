@@ -5,7 +5,7 @@ _**Welcome to my Docker Introduction**_
 <img src="https://github.com/egonrenard/IT-landscape/blob/ec6c9b7ede25c126f0c580625947989c606d4c86/whatiscms.webp">
 
 ##  What is CMS
-CMS stands for **C**ontent **M**anagement **S**ystem, which is a system for managing the content of your website. It ensures that people who have no programming knowledge can still build and manage a website. Therefore, you don't need technical knowledge to build a website with a CMS.
+CMS stands for **C**ontent **M**anagement **S**ystem, which is a system for managing the content of your website. It enables users without programming knowledge to build and manage a website easily. Therefore, you don't need technical knowledge to build a website with a CMS.
 
 The history of the CMS traces back to the first website in history, by Tim Berners-Lee in 1991, which was modeled on an internet-based hypertext system HTML, which represented just text and links. Tim Berners-Lee, the inventor of the world wide web, used the term Web 1.0 to denote the earliest version of the internet.He also proposed an internet-based hypertext system HTML in 1989 and wrote the browser and server-side software in 1990. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/7840c553910fbb5870f2deb9b615aa8c3173baa7/history_cms.webp"> <br>
 
