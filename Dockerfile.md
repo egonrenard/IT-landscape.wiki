@@ -3,18 +3,18 @@ _**Welcome to my wiki of Dockerfile!!**_
 # This page provides more information about a Dockerfile.
 
 
-* ## What is a Dockerfile?
+## What is a Dockerfile?
 <img src="https://github.com/egonrenard/IT-landscape/blob/main/docker-file-uitleg.png" width="400" height="200" align="left">
 A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image.
 The Dockerfile is essentially the instructions to build an image.<br> One of the advantages of using a Dockerfile is that the automatic builds ensure you have the latest version avaible.<br> This is good for the security as you don't want to install any vulnerable software.<br><br>
 
-* ## How to use the Dockerfile?
+## How to use the Dockerfile?
 <img src="https://github.com/egonrenard/IT-landscape/blob/main/dockerfile.png" width="300" height="200" align="right"><Br>
 To use a Dockerfile on your computer you can either create one yourself, download one from your repository or copy one.
 1. _**Create one:**_ The easiest way is to create a file, without extension, with the name Dockerfile. In this file you put in the commands that you want to use.
 1. _**Download:**_ For cloning a Dockerfile or repository you need to have [git](https://gitforwindows.org/)  installed!  After you need to open your terminal and go to the folder where you want to clone the repository to and use `git clone <repository url>`. <Br>
 
-* ## Some examples of a Dockerfile
+## Some examples of a Dockerfile
 > using a text editor or code editor to open a dockerfile you will see something like this:<Br>
 > > #Gebruik een officiële Node.js image als basis<Br>
 > > FROM node:14-alpine<Br><Br>
@@ -30,7 +30,7 @@ To use a Dockerfile on your computer you can either create one yourself, downloa
 
 
 
-* ## Once you have the Dockerfile you can start building images.
+### Once you have the Dockerfile you can start building images.
 Go to the next page to find more information about  < **_[Docker images](https://github.com/egonrenard/IT-landscape/wiki/Docker_image)_**>
 
 
