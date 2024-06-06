@@ -29,6 +29,15 @@ Now you are ready to create a Docker Image of this application.
 1. Right click on the folder getting-started-app and click _**new file**_
 1. Give this file the name _**Dockerfile**_ and put [these commands](https://github.com/egonrenard/IT-landscape/blob/67c2624d06b079f44967ecd625032fcf4ff0c57c/getting-started-app/Dockerfile) in it <br>
 
+### Now we can build the Docker Image
+1. Open your system terminal, for me i'm using PowerShell
+1. Navigate to the getting-started-app
+1. Use the command `docker build -t getting-started .`
+
+
+
+
+
 
 
 
