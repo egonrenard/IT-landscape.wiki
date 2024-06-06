@@ -24,8 +24,8 @@ Docker streamlines the development lifecycle by enabling developers to work in s
 Docker : https://www.docker.com/
 
 ### source citation:
-https://learn.microsoft.com/nl-nl/dotnet/architecture/microservices/container-docker-introduction/docker-defined <br>
-https://kinsta.com/nl/kennisbank/wat-is-docker/ <br>
-https://medium.com/@digomic_88027/what-is-docker-ae478467669b <br>
+* https://learn.microsoft.com/nl-nl/dotnet/architecture/microservices/container-docker-introduction/docker-defined 
+* https://kinsta.com/nl/kennisbank/wat-is-docker/ 
+* https://medium.com/@digomic_88027/what-is-docker-ae478467669b
 
 Next page <**[Docker (Installation)](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started)**>
