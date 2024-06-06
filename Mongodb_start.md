@@ -1,9 +1,9 @@
 # On this page you will find how to start a MongoDb database.
 
-* ##  Introduction
+##  Introduction
 The way i will create a MongoDb server is by using Docker-Compose. So you need docker desktop or the docker-compose plugin. You can find more information about this [here](https://github.com/egonrenard/IT-landscape/wiki/Docker-Compose) .<br>
 
-* ## Step-by-step MongoDb
+## Step-by-step MongoDb
 1. If you want to run a mongoDb server in a container, we will have to create a compose file. This should sound familier. <br>
 But before we start with this, lets search for the official mongodb container image. You can do this with `docker search mongodb`
 1. Create a MongoDb folder. In this folder you need to create a docker-compose.yml & an other folder with the name database.<br> you can create a yml file with the command `New-Item docker-compose.yml` and a new folder with the command `mkdir database` <img src="https://github.com/egonrenard/IT-landscape/blob/a37b623b6e025d9f05b17684b96ce2f11a5f79ae/create_yml_mongodb.png"><img src="https://github.com/egonrenard/IT-landscape/blob/a37b623b6e025d9f05b17684b96ce2f11a5f79ae/create_database.png">
@@ -17,7 +17,7 @@ But before we start with this, lets search for the official mongodb container im
 1. Now you can communicate with the database. You can do the command `use food`<br> Notice that you are now on the database food. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/b049441b88f53e546ba7c177313f22868d976790/switch_db.png"> <br>
 Try also the commands` use mynewdatabase` and `db.mycollection.insertOne("test")` .<br> This will also create a newdatabase if mynewdatabase doesn't excist and this will insert some text in the collection. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/b049441b88f53e546ba7c177313f22868d976790/nieuwe_database_mongodb.png"> <br> <img src="https://github.com/egonrenard/IT-landscape/blob/b049441b88f53e546ba7c177313f22868d976790/insert_mongodb.png">
 
-* ## Commands Mongosh
+## Commands Mongosh
 This the command-line interface that we used to communicate with our mongoDb database. Mongosh allows us to connect to de mongodb server, <br>
 it allows us to execute commands and performs administrative task. <br>
 You can find more information about Mongosh [here](https://www.mongodb.com/docs/mongodb-shell/reference/editor-mode/)
