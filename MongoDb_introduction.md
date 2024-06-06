@@ -30,3 +30,8 @@ Some examples of companies that are using MongoDb are:
 
 
 ### Next page <**[Start with MongoDb](Mongodb_start)**>
+
+### source citation:
+* https://appmaster.io/nl/blog/wat-is-mongodb
+* https://academy.level27.eu/knowledge-base/mongodb/
+* https://kinsta.com/nl/blog/mongodb-database-aanmaken/
