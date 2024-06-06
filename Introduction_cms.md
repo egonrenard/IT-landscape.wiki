@@ -26,3 +26,9 @@ Throughout the evolution of cms, which has been driven by how information on the
 * **[Magento  ](https://business.adobe.com/be_nl/products/magento/magento-commerce.html)** <img src="https://github.com/egonrenard/IT-landscape/blob/4c7e1f67a0a55823d8eeeebc8ea7a7535d08c0b0/magento_icon.png" width="30" height="30">: popular store script distinguished by a comprehensive platform. It is ideal for managing a store with a large number of products. A large community supports them. 
 * **[Blogger  ](https://www.blogger.com/about/?bpli=1)** <img src="https://github.com/egonrenard/IT-landscape/blob/2cb97770922b0010662f305bcd04abd000f131c4/blogger_icon.png" width="30" height="30">:  This is software for blog websites (free). Ideal for beginner bloggers. <br>
 ### Next page <**[CMS & WordPress](My_CMS)**>
+
+### source citation:
+* https://www.forresult.nl/i/wat-is-een-cms
+* https://support.yourhosting.nl/support/solutions/articles/80001059886-wat-is-een-cms-
+* https://www.contentstack.com/blog/all-about-headless/content-management-systems-history-and-headless-cms
+
