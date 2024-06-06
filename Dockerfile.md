@@ -31,7 +31,7 @@ To use a Dockerfile on your computer you can either create one yourself, downloa
 Go to the next page to find more information about  < **_[Docker images](https://github.com/egonrenard/IT-landscape/wiki/Docker_image)_**>
 
 ### source citation:
-https://kinsta.com/nl/kennisbank/wat-is-docker/<br>
-https://www.xxlhosting.nl/blog/haal-meer-uit-docker-door-je-eigen-images-te-maken/#:~:text=Een%20Dockerfile%20is%20een%20bestandje,om%20de%20pizza%20te%20maken.
+* https://kinsta.com/nl/kennisbank/wat-is-docker/<br>
+* https://www.xxlhosting.nl/blog/haal-meer-uit-docker-door-je-eigen-images-te-maken/#:~:text=Een%20Dockerfile%20is%20een%20bestandje,om%20de%20pizza%20te%20maken.
 
 
