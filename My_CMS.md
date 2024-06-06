@@ -52,4 +52,6 @@ WordPress uses five main coding languages:
 
 ### Go to my WordPress Guide <**_[Start with WordPress](Start-with-WordPress)_**>
 
-
+### source citation:
+* https://www.xel.nl/academy/hoe-werkt-wordpress/
+* https://www.wplounge.nl/wat-is-wordpress/
