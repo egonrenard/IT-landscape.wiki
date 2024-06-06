@@ -18,7 +18,7 @@ To build a Docker Image, you need a docker file. You can create the docker file 
 1. Go to [getting started app repository](https://github.com/docker/getting-started-app/tree/main)
 1. Click on Code and copy the URL.
 1. Open in Visiul Studio Code your folder where you want to save the application
-1. Go to Terminal and click new terminal<br> Now you see that there is a terminal opened at the bottem.
+1. Go to Terminal and click _**new terminal**_<br> Now you see that there is a terminal opened at the bottem.
 1. Use the command `git clone https://github.com/docker/getting-started-app.git`. <br> You'll see that the repository is cloned on your system.
 
 Now you are ready to create a Docker Image of this application.
