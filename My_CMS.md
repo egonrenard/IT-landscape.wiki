@@ -6,10 +6,10 @@ _**What is CMS & WordPress!!**_
 <img src="https://github.com/egonrenard/IT-landscape/blob/7840c553910fbb5870f2deb9b615aa8c3173baa7/wordpress.png" width=75% height=75%>
 
 
-* ## WordPress
+## WordPress
 WordPress is the absolute leader as the most used CMS in the world. Because it is the most used CMS globally, and because I have heard a lot about WordPress, I wanted to delve into it. I found online that WordPress is user-friendly, and additionally, I saw that WordPress has many customization options, allowing users to build any type of website. All these points made me choose to create a guide for WordPress.
 
-* ## Coding Languages
+## Coding Languages
 WordPress uses five main coding languages:
 1. **HTML:** This is the universal part of the web. Every page you see on the internet with content inside of it is marked up with some version of HTML.
 
@@ -22,7 +22,7 @@ WordPress uses five main coding languages:
 1. **MySql:** WordPress uses MySQL as a database system to store all content, settings, and user information.
 
 
-* ## Popular Editors
+## Popular Editors
 1. **Classic Editor:** This is an official plugin maintained by the WordPress team that restores the previous WordPress editor and the Edit Post Screen. It allows the use of plugins that extend that screen or otherwise depend on the previous editor. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/90a978b5bf2b2623a38763a3172a6c0b97689421/wordpress_classiceditor.png" width=50% height=50%><br>
 
 1. **Gutenberg Editor:** This editor is designed to make creating content on WordPress a more intuitive and flexible experience. It provides users with the ability to create visually stunning pages and posts using a block-based system, allowing users to add and arrange content easily.<br> <img src="https://github.com/egonrenard/IT-landscape/blob/90a978b5bf2b2623a38763a3172a6c0b97689421/wordpress_gutenberg.jpg" width=50% height=50%><br>
@@ -33,7 +33,7 @@ WordPress uses five main coding languages:
 
 1. **WPBakery Page Builder:** It allows users to create and customize their web pages using a visual drag-and-drop interface. It is widely used because of its ease of use and flexibility, making it suitable for both beginners and experienced web developers. It comes with a range of pre-built templates and elements categorized by industry or niche, making it easy for users to select the one that best suits their website. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/e097c6d7ab49cf87129fe1785578cb215a5dc9dd/wordpress_WPBakery%20Page.jpg" width=50% height=50%><br>
 
-* ## Popular Websites using WordPress
+## Popular Websites using WordPress
 1. **[Time](https://time.com/)** : The Time magazine’s online powerhouse of content.This is one of the most influential weekly news magazines globally, known for its in-depth coverage of current affairs, politics, business, culture and more.
 
 1. **[TechCrunch](https://techcrunch.com/)** : One of the world’s most recognizable tech sites.It is a online publication focused on delivering news, analyses and insights about tech, startups and innovation.
