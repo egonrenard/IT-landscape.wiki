@@ -7,24 +7,16 @@ _**Welcome to my Docker Introduction**_
 ## What is Docker?
 
 <img src="https://github.com/egonrenard/IT-landscape/blob/9862736ed745bcb6b016a523fd62b51a7d981a89/fotos/docker.png" width="300" height="150" align="left" >
-Docker is a platform that allows developers to package applications and their dependencies into containers,<br> wich can then be run consistently across different environments. Docker works by providing a standard way to run your code.
-
-
-Docker is an operating system for containers. This makes it easier to create, deploy and run applications by using these containers.<br>
-These containers can be excecuted on any system that has docker installed, regardless of the underlying infrastructure. 
+Docker is a platform that enables developers to package applications and their dependencies into containers, which can then be run consistently across different environments. It provides a standardized way to run your code by encapsulating it within containers, essentially functioning as an operating system for containers. This simplifies the process of creating, deploying, and running applications.
 
 
 ## The history of Docker?
 <img src="https://github.com/egonrenard/IT-landscape/blob/9862736ed745bcb6b016a523fd62b51a7d981a89/fotos/chronology.jpg" width="400" height="200" align="right" ><br>
-What we know as Docker started out as a platform as a service PaaS in 2008 by Solomon Hykes with the name DotCloud.<br>
-Before 2013 DotCloud was focussed on democratizing the underlying software containers that were running on there platform. 
-
-In 2013 Hykes demoed Docker at PyCon, where he explained that Docker was created because developers kept asking for the underlying technology powering the DotCloud platform. This is how Docker started to grow.
+What we now know as Docker originated as a platform as a service (PaaS) called DotCloud in 2008 by Solomon Hykes. Initially, DotCloud focused on democratizing the underlying software containers running on its platform. In 2013, Hykes showcased Docker at PyCon, explaining that it was developed in response to developers' requests for the underlying technology powering the DotCloud platform. This marked the beginning of Docker's expansion.
 
 ## What can I use Docker for?
 <img src="https://github.com/egonrenard/IT-landscape/blob/9862736ed745bcb6b016a523fd62b51a7d981a89/fotos/docker_use.png" width="300" height="300" align="left" >
-Docker streamlines the development lifecycle by allowing developers to work in standardized environments using local containers which provide your applications and services. Containers are great for continuous integration and continuous delivery (CI/CD) workflows.
-
+Docker streamlines the development lifecycle by enabling developers to work in standardized environments using local containers that encapsulate their applications and services. Containers are particularly useful for continuous integration and continuous delivery (CI/CD) workflows.
 
 
 
