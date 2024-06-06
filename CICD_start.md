@@ -21,13 +21,14 @@ To build a Docker Image, you need a docker file. You can create the docker file 
 1. Go to Terminal and click _**new terminal**_<br> Now you see that there is a terminal opened at the bottem.
 1. Use the command `git clone https://github.com/docker/getting-started-app.git`. <br> You'll see that the repository is cloned on your system.
 
-Now you are ready to create a Docker Image of this application.
+Now you are **ready to create** a Docker Image of this application.
 
 ### Create a Docker Image of the application
 1. In Visual studio code you'll see in the explorer the folder _**getting-started-app**_. Unfold this folder.
 1. You'll see files with the name Read.ME , package.json and .dockerignore. 
 1. Right click on the folder getting-started-app and click _**new file**_
 1. Give this file the name _**Dockerfile**_ and put [these commands](https://github.com/egonrenard/IT-landscape/blob/67c2624d06b079f44967ecd625032fcf4ff0c57c/getting-started-app/Dockerfile) in it <br>
+
 **Save the file** and now we are ready to build the Docker Image
 
 ### Now we can build the Docker Image
