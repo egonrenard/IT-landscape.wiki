@@ -19,10 +19,10 @@ What we now know as Docker originated as a platform as a service (PaaS) called D
 Docker streamlines the development lifecycle by enabling developers to work in standardized environments using local containers that encapsulate their applications and services. Containers are particularly useful for continuous integration and continuous delivery (CI/CD) workflows.
 
 
-
 ### Go to:
 Docker : https://www.docker.com/
 
+<br><br>
 ### source citation:
 * https://learn.microsoft.com/nl-nl/dotnet/architecture/microservices/container-docker-introduction/docker-defined 
 * https://kinsta.com/nl/kennisbank/wat-is-docker/ 
