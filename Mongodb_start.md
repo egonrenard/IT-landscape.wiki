@@ -22,7 +22,10 @@ This the command-line interface that we used to communicate with our mongoDb dat
 it allows us to execute commands and performs administrative task. <br>
 You can find more information about Mongosh [here](https://www.mongodb.com/docs/mongodb-shell/reference/editor-mode/)
 
-
+**here are some usefull commands:**
+*
+*
+*
 MONGO DB => backup & meer commands. (nog aan te passen !!)
 
 
