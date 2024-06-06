@@ -57,4 +57,8 @@ After you can check with `docker compose version` if compose is installed correc
 `docker-compose build` : builds a docker image of the services <br>
 
 
+### source citation:
+* https://docs.docker.com/compose/
+* https://www.baeldung.com/ops/docker-compose
+
 
