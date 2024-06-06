@@ -5,7 +5,7 @@ You can download or purchase them to add or enhance the funcitonality of your Wo
 Plugins allow WordPress users to createt powerful websites without touching a single line of code.
 So the first thing you should do before you start creating a website is go look at the plugins.
 
-* ##  Create a website from Themes
+##  Create a website from Themes
 A WordPress theme is a collection of templates, code files and stylesheets that modify the way a WordPress website is displayed on the frond-end,
 withouth modifying the WordPress software. Some WordPress themes are bundled with a page builder for easy editing and customization.
 It is also good to know that you have to pay for some some functionalities of the themes.
@@ -24,7 +24,7 @@ Here are some photos of a website that I created for my cv.
 
 
 
-* ## Create a website from scratch
+## Create a website from scratch
 I don't recommandate starting a WordPress website from scratch. Especially if you have never designed a website before.
 All the diffrent functionalitis might be intimitating for the first time and it also takes the functionality of WordPress away.
 WordPress is easy to use and has many features. Wordpress is such a versatile, super-friendly cms that can be used by anybody.
