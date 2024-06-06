@@ -1,11 +1,11 @@
 # On this page you will find how to start a webpage with WordPress
 
-* ##  Introduction
+##  Introduction
 The way i will use WordPress is by pulling the WordPress image with Docker to create a WordPress website locally. If you want to follow my steps, you first need to install Docker. If you don't know anything about Docker or don't have it installed, I recommend you go to this [link](https://github.com/egonrenard/IT-landscape/wiki/Getting-Started) and follow the steps. 
 
 You need a database to run the WordPress image there for we also will pull a mysql image to run a database container and phpmyadmin to handle the administration of mysql.
 
-* ## Getting Started
+## Getting Started
 Make sure you have **installed Docker Desktop** and that the application is running. I'll be using the terminal of **visual studio code**.<br> Visual Studio Code is free software that combines the simplicity of a source code editor with powerful developer tooling. If you want to use it, you can download it [here](https://code.visualstudio.com/)
 
 1. Open your terminal and use `docker pull wordpress` to pull the WordPress image.<br> <img src="https://github.com/egonrenard/IT-landscape/blob/e097c6d7ab49cf87129fe1785578cb215a5dc9dd/docker_pull_command.png"><br>
