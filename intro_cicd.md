@@ -9,7 +9,7 @@ CI/CD, short for **C**ontinuous **I**ntegration and **C**ontinuous **D**eployeme
 
 This is often seen as a solution for **large development teams** that want to avoid all **integration problems**. Such inegration problems arises when developers and system administrators workd independently on the development of an application without coordinated processes. 
 
-Ci , Continuous Integration involves regularly merging code changes from multiple contributors into a shard repository, several times a day. While CD, Continuous Delivery is used to ensure that the software can be released to production at any time by automated testing and a streamlined release process but you still need a manual approval before deployement. While with Continuous Deployement the whole release process will be automated. Every change that passes the tests is deployed to production. 
+Ci , **Continuous Integration** involves regularly merging code changes from multiple contributors into a shard repository, several times a day. While CD, **Continuous Delivery** is used to ensure that the software can be released to production at any time by automated testing and a streamlined release process but you still need a manual approval before deployement. While with **Continuous Deployement** the whole release process will be automated. Every change that passes the tests is deployed to production. 
 
 In short, with CI/CD, developers can **automate the process** of building, testing, and deploying code changes, reduce the risk of human errors and enable faster iterations.
 
