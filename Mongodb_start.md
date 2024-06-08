@@ -22,7 +22,7 @@ This the command-line interface that we used to communicate with our mongoDb dat
 You can find more information about Mongosh [here](https://www.mongodb.com/docs/mongodb-shell/reference/editor-mode/)
 
 **here are some usefull commands:**
-* `show dbs` : this will list the available databases on the server. <br>
+* `show dbs` : this will list the available databases on the server. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/ead982d46adc9acf58f69efef137f45dfa1d8112/fotos/mogoshdb-dbs.png">
 * `exit` : you will leave the shell to communicate with the database. <br> 
 * `use testdatabase` : This will use the database with the name testdatabase and if it doesn't exsist it will create the database
 * `db` : This will show you on what database you currently are <br>
