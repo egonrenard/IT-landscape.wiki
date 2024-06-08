@@ -38,7 +38,7 @@ Then one last command that you can use is mongodump . This will dump the entire 
 1. now use the command `mongodump --out /backup` . We dump the data in a folder /backup on the container.<br>
 1. `Exit` the bash of the container. <br>
 1. Use docker ps to know the port number of your mongo container. We need the container id to copy the backup from.<br>
-1. the use the command `docker cp <containerid>:/backup <path/to/your/local/directory> ` Make sure to change the _<containerid>_ with your id of your container and _<path/to/your/local/directory>_ with the path where you want to save the backup. <br> We made a copy of the /backup folder on our container and saved it on our local machine.
+1. the use the command `docker cp <containerid>:/backup <path/to/your/local/directory> ` Make sure to change the _**<containerid>**_ with your id of your container and _**<path/to/your/local/directory>**_ with the path where you want to save the backup. <br> We made a copy of the /backup folder on our container and saved it on our local machine.
 
 
 
