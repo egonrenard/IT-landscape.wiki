@@ -24,8 +24,8 @@ You can find more information about Mongosh [here](https://www.mongodb.com/docs/
 **here are some usefull commands:**
 * `show dbs` : this will list the available databases on the server. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/ead982d46adc9acf58f69efef137f45dfa1d8112/fotos/mogoshdb-dbs.png">
 * `exit` : you will leave the shell to communicate with the database. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/ead982d46adc9acf58f69efef137f45dfa1d8112/fotos/exit.png">
-* `use testdatabase` : This will use the database with the name testdatabase and if it doesn't exsist it will create the database. <br> <img src="https://github.com/egonrenard/IT-landscape/blob/ead982d46adc9acf58f69efef137f45dfa1d8112/fotos/use.database.png">
-<br* `db` : This will show you on what database you currently are <br> <img src="https://github.com/egonrenard/IT-landscape/blob/ead982d46adc9acf58f69efef137f45dfa1d8112/fotos/db.png">
+* `use testdatabase` : This will use the database with the name testdatabase and if it doesn't exsist it will create the database. <br> 
+* `db` : This will show you on what database you currently are <br> <img src="https://github.com/egonrenard/IT-landscape/blob/ead982d46adc9acf58f69efef137f45dfa1d8112/fotos/db.png">
 * `db.nameofcollection.insert("helloworld")` : This will create in your database a collection with the name "nameofcollection" and insert "helloworld" in the collection. <br><img src="https://github.com/egonrenard/IT-landscape/blob/ead982d46adc9acf58f69efef137f45dfa1d8112/fotos/collection.insert.png">
 * `help` : The mongoDb shell will return a list of more detailed help entries you can use.<br>img src="https://github.com/egonrenard/IT-landscape/blob/ead982d46adc9acf58f69efef137f45dfa1d8112/fotos/help.png">
 * `db.nameofcollection.help()` : this will list the available commands you can perform on your collection. <br><img src="https://github.com/egonrenard/IT-landscape/blob/ead982d46adc9acf58f69efef137f45dfa1d8112/fotos/collections.help.png">
